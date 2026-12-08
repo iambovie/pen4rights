@@ -1,0 +1,47 @@
+---
+import Card from './Card.astro';
+import Img from './Img.astro';
+import { catLabel, fmtDate, ICONS, other, T, type Article, type Lang } from '../lib/site';
+
+interface Props {
+  a: Article;
+  items: Article[]; // all articles in this language, newest first
+}
+const { a, items } = Astro.props;
+const lang = a.lang as Lang;
+const t = T[lang];
+const i = items.findIndex((x) => x.path === a.path);
+const newer = i > 0 ? items[i - 1] : null;
+const older = i + 1 < items.length ? items[i + 1] : null;
+const others = items.filter((x) => x.path !== a.path);
+const related = others.filter((x) => x.cat === a.cat).slice(0, 3);
+if (related.length < 3) related.push(...others.filter((x) => !related.includes(x)).slice(0, 3 - related.length));
+const cat = catLabel(a.cat, lang);
+---
+<article class="article" data-pagefind-body data-pagefind-filter={`category:${cat}`} data-cat={a.cat}
+  data-date={fmtDate(a.date, lang)} data-pagefind-meta="catkey[data-cat], date[data-date]">
+  <header class="article-head wrap narrow">
+    <a class={`chip cat-${a.cat}`} href={`/${lang}/category/${a.cat}/`} data-pagefind-ignore>{cat}</a>
+    <h1 data-pagefind-meta="title">{a.title}</h1>
+    <div class="byline" data-pagefind-ignore><span>{a.author}</span><time datetime={a.date}>{fmtDate(a.date, lang)}</time><span class="read"><Fragment set:html={ICONS.clock} /> {a.minutes} {t.minRead}</span>{a.translation && <a class="btn small" href={`/${a.translation}`} hreflang={other(lang)}>{t.translation}</a>}</div>
+  </header>
+  <div class="wrap narrow">{a.hero && a.img && <figure class="article-hero"><Img src={a.img} sizes="(max-width: 800px) 100vw, 760px" eager /></figure>}</div>
+  <div class:list={['article-layout', { 'has-toc': a.toc }]}><Fragment set:html={a.toc} /><div class="prose" data-go-note={t.goToNote} set:html={a.html} /></div>
+  <div class="wrap narrow share" data-pagefind-ignore="all">
+    <span>{t.share}</span>
+    <button class="btn small" data-copy><Fragment set:html={ICONS.link} /> {t.copyLink}</button>
+    <a class="btn small" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+    <a class="btn small" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+    <a class="btn small" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn small ghost" href={a.orig} target="_blank" rel="noopener">{t.original} ↗</a>
+  </div>
+  <div class="wrap narrow" data-pagefind-ignore="all">
+    {(newer || older) && (
+      <nav class="prevnext">
+        {newer ? <a class="pn newer" href={`/${newer.path}`}><small>{t.newer}</small><span>{newer.title}</span></a> : <span />}
+        {older ? <a class="pn older" href={`/${older.path}`}><small>{t.older}</small><span>{older.title}</span></a> : <span />}
+      </nav>
+    )}
+  </div>
+</article>
+<section class="wrap block related"><h2>{t.related}</h2><div class="grid grid-3">{related.map((r) => <Card a={r} lang={lang} />)}</div></section>

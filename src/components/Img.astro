@@ -1,0 +1,23 @@
+---
+// Responsive <img> for an uploaded image ("media/…"), using the WebP variants made by prepare.py.
+// Falls back to the original file when there are no variants (e.g. GIFs, or Pillow not installed).
+import { IMAGES } from '../lib/site';
+
+interface Props {
+  src: string;
+  sizes: string;
+  alt?: string;
+  eager?: boolean;
+}
+const { src, sizes, alt = '', eager = false } = Astro.props;
+const info = IMAGES[src];
+const vs = info?.variants;
+const fallback = vs ? (vs.find(([w]) => w >= 960)?.[1] ?? vs[vs.length - 1][1]) : src;
+const srcset = vs?.map(([w, r]) => `/${r} ${w}w`).join(', ');
+---
+{info ? (
+  <img src={`/${fallback}`} srcset={srcset} sizes={sizes} width={info.w} height={info.h} alt={alt}
+    fetchpriority={eager ? 'high' : undefined} loading={eager ? undefined : 'lazy'} decoding="async" />
+) : (
+  <img src={`/${src}`} alt={alt} fetchpriority={eager ? 'high' : undefined} loading={eager ? undefined : 'lazy'} decoding="async" />
+)}

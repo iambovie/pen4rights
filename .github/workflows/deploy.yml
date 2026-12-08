@@ -1,0 +1,116 @@
+# Pulls new posts from WordPress every day, rebuilds the site and deploys it to Cloudflare Pages.
+#
+# One-time setup (repository Settings -> Secrets and variables -> Actions):
+#   secrets   CLOUDFLARE_API_TOKEN   token with the "Cloudflare Pages: Edit" permission
+#             CLOUDFLARE_ACCOUNT_ID  shown in the Cloudflare dashboard sidebar
+#   variables CF_PAGES_PROJECT       Pages project name (default: maldivians4chagos)
+#             SITE_URL               public address of the site (default: https://maldivians4chagos.com)
+#             WP_URL                 where WordPress lives (default: https://maldivians4chagos.com)
+# Without the Cloudflare secrets the workflow still syncs, builds and checks the site, but skips deploying.
+
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 1 * * *" # daily, 06:00 Maldives time
+  workflow_dispatch: # "Run workflow" button: always rebuilds and deploys
+
+permissions:
+  contents: write # to commit the refreshed data/*.json back to the repository
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SITE_URL: ${{ vars.SITE_URL || 'https://maldivians4chagos.com' }}
+      WP_URL: ${{ vars.WP_URL || 'https://maldivians4chagos.com' }}
+      HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - uses: actions/setup-node@v4 # Astro and Pagefind
+        with:
+          node-version: "22"
+          cache: npm
+
+      - run: pip install -r requirements.txt
+      - run: npm ci
+
+      # Uploads (~300 MB) and optimised images live in the Actions cache, not in Git.
+      - name: Restore uploads and image cache
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/media
+            .cache/img
+          key: media-${{ github.run_id }}
+          restore-keys: media-
+
+      - name: Pull latest content from WordPress
+        id: sync
+        run: python sync.py
+
+      - name: Decide whether to publish
+        id: go
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "${{ steps.sync.outputs.changed }}" = "true" ]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No changes in WordPress since the last run - nothing to publish."
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build site (prepare.py -> Astro -> Pagefind)
+        if: steps.go.outputs.publish == 'true'
+        run: npm run build
+
+      - name: Type-check templates
+        if: steps.go.outputs.publish == 'true'
+        run: npx astro check
+
+      - name: Save uploads and image cache
+        if: steps.go.outputs.publish == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/media
+            .cache/img
+          key: media-${{ github.run_id }}
+
+      - name: Deploy to Cloudflare Pages
+        if: steps.go.outputs.publish == 'true' && env.HAS_CLOUDFLARE == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy site --project-name=${{ vars.CF_PAGES_PROJECT || 'maldivians4chagos' }} --branch=main --commit-dirty=true
+
+      - name: Note skipped deploy
+        if: steps.go.outputs.publish == 'true' && env.HAS_CLOUDFLARE != 'true'
+        run: echo "::notice::Built OK. Add the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets to deploy."
+
+      # Keeps a history of the content in Git (only after a successful build).
+      - name: Commit refreshed content
+        if: steps.sync.outputs.changed == 'true' && steps.go.outputs.publish == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Content sync from WordPress"
+            git pull --rebase --autostash
+            git push
+          fi

@@ -1,0 +1,84 @@
+{
+  "namespace": "pfr/v1",
+  "routes": {
+    "/pfr/v1": {
+      "namespace": "pfr/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": {
+            "namespace": {
+              "default": "pfr/v1",
+              "required": false
+            },
+            "context": {
+              "default": "view",
+              "required": false
+            }
+          }
+        }
+      ],
+      "_links": {
+        "self": [
+          {
+            "href": "https://maldivians4chagos.com/wp-json/pfr/v1"
+          }
+        ]
+      }
+    },
+    "/pfr/v1/search": {
+      "namespace": "pfr/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ],
+      "_links": {
+        "self": [
+          {
+            "href": "https://maldivians4chagos.com/wp-json/pfr/v1/search"
+          }
+        ]
+      }
+    },
+    "/pfr/v1/version": {
+      "namespace": "pfr/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ],
+      "_links": {
+        "self": [
+          {
+            "href": "https://maldivians4chagos.com/wp-json/pfr/v1/version"
+          }
+        ]
+      }
+    }
+  },
+  "_links": {
+    "up": [
+      {
+        "href": "https://maldivians4chagos.com/wp-json/"
+      }
+    ]
+  }
+}

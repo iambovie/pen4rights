@@ -1,0 +1,27 @@
+---
+import Card from './Card.astro';
+import SectionHead from './SectionHead.astro';
+import { T, type Article, type Lang } from '../lib/site';
+
+interface Props {
+  s: { lang: string; slug: string; title: string; html: string };
+  items: Article[];
+}
+const { s, items } = Astro.props;
+const lang = s.lang as Lang;
+const t = T[lang];
+// The Advocacy and Research pages end with their latest articles.
+const cats: Record<string, string[]> = {
+  advocacy: ['advocacy', 'statements', 'campaign', 'opinion'],
+  research: ['research', 'history', 'legal', 'updates'],
+};
+const latest = cats[s.slug] ? items.filter((a) => cats[s.slug].includes(a.cat)).slice(0, 6) : [];
+---
+<section class="page-head"><div class="wrap narrow"><p class="eyebrow">{t.site}</p><h1 data-pagefind-body data-pagefind-meta="title">{s.title}</h1></div></section>
+<section class="wrap narrow prose page-body" data-pagefind-body set:html={s.html} />
+{latest.length > 0 && (
+  <section class="wrap block">
+    <SectionHead title={t.latest} link={{ href: `/${lang}/articles/`, label: t.allArticles }} />
+    <div class="grid grid-3">{latest.map((a) => <Card a={a} lang={lang} />)}</div>
+  </section>
+)}

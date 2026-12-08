@@ -1,0 +1,31 @@
+---
+// Category chips. On the articles page they filter in place (app.js); on category pages they are links.
+import { CATEGORIES, catLabel, T, type Article, type Lang } from '../lib/site';
+
+interface Props {
+  lang: Lang;
+  items: Article[]; // all articles in this language (for the counts)
+  active?: string;
+  links?: boolean;
+}
+const { lang, items, active = 'all', links = false } = Astro.props;
+const count = (id: string) => items.filter((a) => a.cat === id).length;
+const cats = CATEGORIES.filter((c) => count(c.id));
+---
+<div class="filters" role="toolbar">
+  {links ? (
+    <>
+      <a class:list={['filter', { on: active === 'all' }]} href={`/${lang}/articles/`}>{T[lang].all}</a>
+      {cats.map((c) => (
+        <a class:list={['filter', { on: active === c.id }]} href={`/${lang}/category/${c.id}/`}>{catLabel(c.id, lang)} <span>{count(c.id)}</span></a>
+      ))}
+    </>
+  ) : (
+    <>
+      <button class="filter on" data-filter="all">{T[lang].all} <span>{items.length}</span></button>
+      {cats.map((c) => (
+        <button class="filter" data-filter={c.id}>{catLabel(c.id, lang)} <span>{count(c.id)}</span></button>
+      ))}
+    </>
+  )}
+</div>

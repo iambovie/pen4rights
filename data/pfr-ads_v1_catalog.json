@@ -1,0 +1,1305 @@
+{
+  "rates": {
+    "home": 75,
+    "section": 40,
+    "category": 50,
+    "individual": 20
+  },
+  "sections": {
+    "legal": [
+      "Legal & International Law",
+      "ޤާނޫނާއި ބައިނަލްއަޤުވާމީ ޤާނޫނު"
+    ],
+    "history": [
+      "History & Archives",
+      "ތާރީޚާއި އަރުޝީފު"
+    ],
+    "research": [
+      "Research",
+      "ދިރާސާ"
+    ],
+    "advocacy": [
+      "Open Letters",
+      "ހުޅުވާލާ ސިޓީތައް"
+    ],
+    "statements": [
+      "Statements & Clarifications",
+      "ބަޔާންތަކާއި ސާފުކުރުން"
+    ],
+    "opinion": [
+      "Opinion",
+      "ޚިޔާލު"
+    ],
+    "updates": [
+      "Folhlhavai Updates",
+      "ފޮއްޅަވައިގެ ޚަބަރު"
+    ],
+    "campaign": [
+      "Campaign",
+      "ކެމްޕެއިން"
+    ]
+  },
+  "targets": [
+    {
+      "id": "6322",
+      "label": "About Pen for Rights",
+      "edition": "en",
+      "type": "page"
+    },
+    {
+      "id": "6323",
+      "label": "Maldivians for Chagos",
+      "edition": "en",
+      "type": "page"
+    },
+    {
+      "id": "6324",
+      "label": "Indian Ocean Decolonisation Initiative",
+      "edition": "en",
+      "type": "page"
+    },
+    {
+      "id": "6325",
+      "label": "Research, Advocacy & Publication Standards",
+      "edition": "en",
+      "type": "page"
+    },
+    {
+      "id": "6329",
+      "label": "ޕެން ފޯ ރައިޓްސް ގެ ތަޢާރަފް",
+      "edition": "dv",
+      "type": "page"
+    },
+    {
+      "id": "6330",
+      "label": "ޕެން ފޮރ ރައިޓްސްގެ އެޑްވޮކަސީ ޕްލެޓްފޯމް",
+      "edition": "dv",
+      "type": "page"
+    },
+    {
+      "id": "6331",
+      "label": "ބަހުސް އަދި ލިޔެކިޔުން",
+      "edition": "dv",
+      "type": "page"
+    },
+    {
+      "id": "6332",
+      "label": "ނަޝްރީތަކުގެ މިންގަނޑު",
+      "edition": "dv",
+      "type": "page"
+    },
+    {
+      "id": "6589",
+      "label": "Protected, Then Claimed – How France Turned Its Protection of the Maldives into a Claim to Folhlhavai (Chagos)",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6570",
+      "label": "Beyond the Baselines: Why Folhlhavai (Chagos) Belongs Within the Constitutional Territory of the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6102",
+      "label": "A Name Without a Place: The Conceição wreck and the Peros Banhos label",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6083",
+      "label": "Rangel’s Island and the Missing Horizon: The Conceição wreck and the retrospective identification of Peros Banhos",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6074",
+      "label": "The Missing Deed to Folhlhavai (Chagos Archipelago)",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6064",
+      "label": "The Unexamined Legitimacy of French Acquisition of Folhlhavai (Chagos Archipelago) and the Maldivian Claim",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6053",
+      "label": "Why Is the UK Hesitant to List Folhlhavai (Chagos Archipelago)?",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6042",
+      "label": "Was Folhlhavai (Chagos Archipelago) Ever Transferred to Britain? Re-examining the Legal Foundation of British Rule",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6019",
+      "label": "An Open Letter to the Prime Minister of the United Kingdom on Folhlhavai (Chagos Archipelago) and the Unanswered Question of Antecedent Title",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "6016",
+      "label": "An open letter to the Prime Minister of Mauritius on Folhlhavai (Chagos Archipelago)",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "6003",
+      "label": "When Strategic Silence Is Mistaken for Regional Harmony: A Response to a Retired Brigadier General",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "5992",
+      "label": "Who Audits the Experts? Why Order Matters in the Folhlhavai Sovereignty Case",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "5973",
+      "label": "UNGA 81 and Folhlhavai (Chagos Archipelago): The Maldives Has a September Window It Cannot Afford to Waste",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "5968",
+      "label": "Silence Is Not a Deed of Surrender: Why Estoppel and Acquiescence Do Not Foreclose the Folhlhavai (Chagos) Claim",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "5959",
+      "label": "Beyond the ITLOS Boundary: Why the Maldives Must Address the Antecedent Title to Folhlhavai (Chagos Archipelago)",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "5953",
+      "label": "UK Foreign Office Responds to Pen for Rights on Folhlhavai (Chagos Archipelago): Maintains Sovereignty Is a UK–Mauritius Matter and Rejects CERD Decision 1 (2025)",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "5943",
+      "label": "Kola Island, the Gola People and Golaavahi in the Maldives: Reconsidering the Historical Identity of Foalhavahi (Diego Garcia)",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "5929",
+      "label": "From Golaavehi to Foalhavahi: Phonetic Evidence and the Lost Toponymy of Folhlhavai (Chagos)",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "5914",
+      "label": "Folhlhavai: The Maldives Must Decide What Case It Is Actually Making",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "5890",
+      "label": "Writing Away Sovereignty: Constitutional Theory, Political Crisis, and the Colonial Construction of the Maldives, 1883–1887",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "5866",
+      "label": "The Night the Lights Came",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "5844",
+      "label": "Maritime Predation and the Maldivian Periphery: Re-examining the Malais/Malé Category in Mascarene Slave Records and its Relevance to Southern Maldivian Oral Tradition",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "5814",
+      "label": "Pen for Rights Seeks Clarification from UK Foreign Secretary on the Diplomatic Process Behind the Proposed UK–Mauritius Folhlhavai (Chagos) Treaty",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "5802",
+      "label": "Pen for Rights Seeks Clarification from UK Attorney General on the Legal Basis of the Proposed UK–Mauritius Folhlhavai (Chagos) Treaty",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "5793",
+      "label": "Archives, Colonial Legacies, and National Memory: Reflections from an International Archives Week Presentation",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "5785",
+      "label": "Chagossian Delegation’s London Visit Highlights Growing Questions Over Representation and Decolonisation",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "5778",
+      "label": "Muizzu Says the “Sold Sea” Has Been Recovered. The Real Dispute, However, Is Much Larger Than a Maritime Boundary",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "5719",
+      "label": "An Open Letter to President Donald J. Trump on Folhlhavai (Chagos), Decolonisation, and the Integrity of the International Order",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "5683",
+      "label": "Decolonisation for Some, Hegemony for Others: India’s Strategic Double Game in the Global South",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "5662",
+      "label": "It Was Mauritius That Acquiesced to British Sovereignty Over Chagos. The Maldives Never Did.",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "5656",
+      "label": "Mauritius’ IOTC Chagos Gambit: Why the Maldives Moved First to Assert Its Legitimate Interest in the Future Status and Governance of Chagos, or Foalhavahi",
+      "edition": "en",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "5650",
+      "label": "STATEMENT: India’s Chagos Declaration During Maldivian Foreign Minister’s Visit Demands Immediate Clarification",
+      "edition": "en",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "5640",
+      "label": "When a Case Against the United Kingdom Rewrites the Maldives’ Map",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "5106",
+      "label": "A Headache of Its Own Making: ORF’s Misreading of Chagos, Law, and the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "5048",
+      "label": "When the Mask Falls: Fereithaa, Foalhavahi, and the Hidden Maritime War in the Indian Ocean",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "5021",
+      "label": "Foalhavahi: Cartographic Severance from the Maldivian Maritime System",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4994",
+      "label": "UK Parliamentary Scrutiny of the Chagos Agreement Raises Human Rights Concerns While Broader Questions Move to Foreign Affairs Review",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4989",
+      "label": "Open Statement on the Visit of the U.S. Special Envoy to the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "4974",
+      "label": "Indigenous Peoples and Settler Communities in International Law: The Historical Formation of the Foalhavahi Settler Community and the Legal Consequences for Self-Determination",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4958",
+      "label": "Suspension of Diplomatic Relations Does Not Suspend International Law: A Civic Response to the Communiqué of the Republic of Mauritius (27 February 2026)",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4949",
+      "label": "Theatre at Westminster, Law at The Hague: The Lawful Path for the Maldives to Reopen the Chagos Question at the United Nations",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4945",
+      "label": "Chagos Requires a Lawful Decolonisation Process – Not Bilateral Closure",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4928",
+      "label": "Chagos, Resolution 73/295, and the Limits of Judicial Authority: Why Parliament Must Distinguish Political Recommendation from Binding Law",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4908",
+      "label": "Theeru Raajje across the Carlsberg Ridge: Indigenous Maritime Orientation and the Naming of Foalhavahi (later rendered as Chagos) in the Indian Ocean",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "4882",
+      "label": "An Open Legal Rejoinder on the Chagos Question",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4871",
+      "label": "Statement on Recent Public Commentary Concerning Diego Garcia",
+      "edition": "en",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "4679",
+      "label": "Îliens, Mozambiques, and the Ethnogenesis of the Chagos Population: Reassessing Islander Identity and Colonial Misclassification in the Western Indian Ocean",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "4589",
+      "label": "Foalhavahi, Polvera, and the Cartographic Reconstitution of Chagos: Colonial Mapping, Toponymic Erasure, and the Maldives–Chagos Corridor (1519–1809)",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "4576",
+      "label": "Statement on Accelerated UK Parliamentary Ratification of the Chagos Agreement",
+      "edition": "en",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "4572",
+      "label": "“Mozambican” as a Bureaucratic Fiction in the Indian Ocean",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "4563",
+      "label": "Erased at the Hub: Maldivian Enslavement, Colonial Misclassification, and Archival Silence in the Indian Ocean World",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "4551",
+      "label": "Addendum to the Rejoinder to UK FCDO Letter TO2025/31423: Subsequent Developments Affecting the Chagos Process",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4538",
+      "label": "Rejoinder to UK FCDO Letter TO2025/31423: The Maldivian Dimension of the Chagos Question",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4531",
+      "label": "Open Letter to the Ambassador of the People’s Republic of China in the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "4519",
+      "label": "A Friendly Warning to the Region: Why Malé Must Not Become a Detour from UN Decolonisation",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4513",
+      "label": "The Chinese Record That Reopens Chagos: Pre-Colonial Recognition of the Maldives and the Legal Blind Spot of 1946",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "4501",
+      "label": "CERD Cracks the Mauritius Narrative: Why the Chagos Door Just Opened for the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "4482",
+      "label": "The Maldivian Graves of Diego Garcia: A Sailor’s Discovery That Rewrites Colonial History",
+      "edition": "en",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "4157",
+      "label": "Special Report: India’s Decolonisation Narrative Is a Costume. Its Strategic Project in the Indian Ocean Is Not.",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "4151",
+      "label": "Jurisdiction by Shortcut? ITLOS, Soft Law, and the Chagos Archipelago: A Critical Appraisal of Mauritius v. Maldives (2021)",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "4143",
+      "label": "Official Statement on the Repeal of Section 76B of the Mauritian Criminal Code",
+      "edition": "en",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "4121",
+      "label": "Repealing Resolution 2066 (XX): Correcting the UN’s Decolonisation Defect and the Assumptions that Shaped It",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "4104",
+      "label": "The Two Great Deceits: How Mauritius Rewrote Its Borders to Seize the Sea – The 1982 Amendment Behind the Chagos Claim",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "4079",
+      "label": "Contingency: Recognition of Maldivian Sovereignty over the Chagos Archipelago as a Lawful Decolonisation Pathway",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "4067",
+      "label": "Open Letter to the Minister of Foreign Affairs, Dr. Abdulla Khaleel",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "4059",
+      "label": "The Horror Diary of Lancaster House: Mauritius’ Complicity in the Colonial Crime Against the Maldives and Chagossians",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "4046",
+      "label": "The First Wrong: How Britain Erased Maldivians from Chagos – and Buried the Evidence in Fire",
+      "edition": "en",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "4006",
+      "label": "Open Letter to the Ambassador of the French Republic to the Maldives (resident in Colombo, Sri Lanka)",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3991",
+      "label": "Open Letter to the Ambassador of the People’s Republic of China in the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3977",
+      "label": "Open Letter to the Ambassador of the Russian Federation (Accredited to the Maldives)",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3963",
+      "label": "Open Letter to the Ambassador of the United States of America in the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3936",
+      "label": "Open Letter to the High Commissioner of India in the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3915",
+      "label": "Open Letter to the British High Commissioner in the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3827",
+      "label": "The Case the UN Forgot: Why Chagos Was Never Listed and Why the Maldives Was Silenced",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "3812",
+      "label": "Chagos and the UN’s ‘Block-and-Overturn’ Pattern, with Maldivian Rights Back in Frame",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "3803",
+      "label": "Chagos Forum in Malé Brings History, Strategy, and Science Into Focus",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "3796",
+      "label": "The Letter That Defied Empire: Maldives and the Unfinished Sovereignty of Chagos",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "3781",
+      "label": "Why the UK–Mauritius Chagos Deal Has No Legal Force Against the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "3757",
+      "label": "Open Letter to His Holiness Pope Leo XIV",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3749",
+      "label": "How the UK and US, Not Mauritius, Hold the Key to Chagos: The Maldives Is the Rightful Heir, Mauritius the Imposter",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "3740",
+      "label": "Starmer’s Chagos Deal: Fraud, Lawfare, and the Betrayal of Maldivian Sovereignty",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "3721",
+      "label": "Qasim Ibrahim Endorses Chagos Memoranda: A Statesman’s Signature Against Colonial Fraud",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "3621",
+      "label": "As the Chagos Islands Deal Gets Worse and Worse, Why the Maldives Cannot Be Ignored",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "3610",
+      "label": "Is the Maldives’ Engagement in ITLOS Proceedings the Path Forward on Chagos Sovereignty?",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "3597",
+      "label": "Join the Narrative Frontline: Writers and Content Creators Needed",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "3531",
+      "label": "60 Years On, Chagos Remains Severed: Sovereignty Not Yet Restored",
+      "edition": "en",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "3237",
+      "label": "History Hijacked. Memory Mobilised. The Reckoning Begins.",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "3195",
+      "label": "Chagos Sovereignty Campaign Reaches Abbas Ibrahim, Keeper of State Legacy",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "3190",
+      "label": "Global 500 laureate, Mohamed Zahir, joins Maldivians in signing the Chagos petition",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "3166",
+      "label": "Chagos Truth Files Delivered: Parliament Speaker Receives Dossier on Legal Laundering and UN Manipulation",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "2576",
+      "label": "Reformist Voice from Exile: Ilyas Hussain Ibrahim Signs Chagos Petition from New Zealand",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "2571",
+      "label": "Chagos Momentum Swells: Veteran of State Enterprise Governance Rallies Behind Maldivians4Chagos",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "2566",
+      "label": "Beyond Titles: Inside the Functional Structure of Maldivians4Chagos",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "2563",
+      "label": "Convene in Quiet Power: Reflection Council of Seniors Gather for Updates from Admin Custodian and Research Desk",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "2560",
+      "label": "Chagos Claim Hits Saudi, Pakistan Missions",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "705",
+      "label": "Maritime Mirage: Mauritius’ Sovereignty Scam, Maldives’ Stand, and Oxman’s Lone Legal Light",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "701",
+      "label": "Why Foundational Scholarship Cannot Be Overlooked in Colonial and Post-Colonial Narratives",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "697",
+      "label": "Professor Ker‑Lindsay’s Chagos Calculus: Time to Factor in the Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "694",
+      "label": "Chagos Sovereignty: Hamdun Hameed Initials Diplomatic Letters on Chagos",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "690",
+      "label": "Retired Brigadier General Ahmed Nilam Joins in Historic Petition for Chagos Restoration",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "687",
+      "label": "Former Minister Athifa Sign Historic Petition Demanding Restoration of Chagos to Maldives",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "684",
+      "label": "Veteran Journalist and Historian Imad Hassan Latheef Signs Chagos Sovereignty Petition",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "680",
+      "label": "Former President Yameen Calls for AG’s Removal, Demands Action on Chagos",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "674",
+      "label": "Why We Need to Have a Critical Look at Philippe Sands and The Last Colony",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "667",
+      "label": "Momentum Builds – Prominent Maldivians Rally Behind Sovereignty Petition for Chagos",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "664",
+      "label": "A Plea to UNC-24; ICJ; and ITLOS for Review and Remediation",
+      "edition": "en",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "649",
+      "label": "Reading Philippe Sands and The Last Colony critically",
+      "edition": "en",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "644",
+      "label": "Delimitation Before Decolonization: A Legal Contradiction in the ITLOS Ruling on Chagos",
+      "edition": "en",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "610",
+      "label": "Former Maldivian Leaders Demand Chagos Be Returned to Maldives: A Strategic Legal Appeal for Decolonization",
+      "edition": "en",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6639",
+      "label": "ފަރަންސޭސިވިލާތުން ދިވެހިރާއްޖެއަށް ދިން ހިމާޔަތް ފޯޅަވައްސަށް ކުރި ދައުވާއަކަށް ބަދަލުވެގެންދިޔަ ގޮތް",
+      "edition": "dv",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6568",
+      "label": "ބޭސްލައިންތަކުގެ ބޭރަށް: ފޮއްޅަވައިއަކީ ދިވެހިރާއްޖޭގެ ދުސްތޫރީ ސަރަހައްދުކަމަށް ޤާނޫނު އަސާސީ ބަޔާން ކުރޭ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6194",
+      "label": "ތަނެއް ނެތި ނަމެއް: ކޮންސެއިސާއޯ ނައު އުރުނު ފަރާއި ޕެރޯސް ބަންހޯސްގެ ނަން ރާއްޖޭގެ ކަންދޫ އަތޮޅަށް ބަދަލުކުރުމުގެ އޮޅުވާލުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6196",
+      "label": "ފޮއްޅަވައިގެ މައްޗަށް ފަރަންސޭސި މިލްކުވެރިކަން އޮތްކަމުގެ ގެއްލިފައިވާ ލިޔުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6198",
+      "label": "ފަރަންސޭސިން ފޮއްޅަވައި އިނގިރޭސިންނާ ހަވާލު ކުރިތޯ – އެތާގައި ހިންގާ އިނގިރޭސި ވެރިކަމުގެ ގާނޫނީ ބިންގާ އަލުން މުރާޖައާ ކުރުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6200",
+      "label": "ފޮއްޅަވައި ދައުވާގައި އެކްސްޕާޓުންގެ މަސައްކަތް އޯޑިޓް ކުރާނީ ކާކު؟",
+      "edition": "dv",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6202",
+      "label": "އދ. ގެ 81 ވަނަ ޢާންމު މަޖިލީސް: ރާއްޖެއަށް ގެއްލުވާލެވެން ނެތް ސެޕްޓެމްބަރުގެ ފުރުޞަތު",
+      "edition": "dv",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "6204",
+      "label": "ހިމޭނުން އޮތުމަކީ އަމާންދިން ކަމުގެ ސޮޔެއް ނޫން: ފޮއްޅަވައިގެ ދައުވާގައި “އެކްއީސެންސް” އާއި “އެސްޓޮޕެލް” އިން ހުރަސްނޭޅޭނެ ސަބަބުތައް",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6209",
+      "label": "އިޓްލޮސް (ITLOS) ގެ ބައުންޑަރީން ބޭރަށް: ފޮއްޅަވައިގެ މައްޗަށް ދިވެހިރާއްޖެއަށް އޮތް އިހުގެ މިލްކުވެރިކަމުގެ ހައްޤާ މެދު ދައުވާ ކުރަންޖެހޭ ސަބަބު",
+      "edition": "dv",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6207",
+      "label": "ފޮއްޅަވައިގެ މައްސަލާގައި ‘ޕެން ފޯ ރައިޓްސް’ އަށް އިނގިރޭސި ފޮރިން އޮފީހުން ދިން ޖަވާބު: މައްސަލައަކީ އިނގިރޭސިވިލާތާއި މޮރިޝަސްއާ ދެމެދު ކަމެއް – ސާޑް (CERD) އިން ގެންގުޅުނު އުސޫލާ މެދު އިނގިރޭސިންގެ ޝަކުވާ",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6215",
+      "label": "ކޮލާ ޖަޒީރާއާއި، ގޮލާ މީހުން: ގޮލާވެހި އާއި ފޯޅަވަހީގެ ތާރީޚީ ފާހަގަތަކުގެ މައްޗަށް އަލުން ބަލާލުމެއް",
+      "edition": "dv",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6217",
+      "label": "ގޮލާވެހި އަކީ ފޯޅަވަހި ކަމުގެ ހެކި: ފޮއްޅަވައިގެ ގެއްލިފައިވާ ނަންތައް ހޯދުމުގެ ދިރާސާގެ އަލީގައި",
+      "edition": "dv",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6218",
+      "label": "ފޮއްޅަވައި: ދިވެހިރާއްޖެއިން ވަކާލާތުކުރާ މައްސަލައާއި، އެ މައްސަލައިގެ ދަޢުވާ ހުށަހަޅާނެ ކޯޓު އެޓާނީ ޖެނެރަލްގެ އޮފީހަށް އެނގިފައި އޮތުން މުހިންމު",
+      "edition": "dv",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6213",
+      "label": "ޕްރޮޓެކްޓަރޭޓެއްތޯ ނުވަތަ ޕްރޮޓެކްޓަޑް ސްޓޭޓެއްތޯ؟ އިނގިރޭސިވިލާތުގެ ދުސްތޫރީ އިސްތިލާހުތަކާއި، ދިވެހިރާއްޖޭގެ ޤާނޫނީ ހައިސިއްޔަތު، 1887-1965",
+      "edition": "dv",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6228",
+      "label": "އެޗްސީޕީ ބެލްގެ ގަލަމުން ރާއްޖޭގެ ސިޔާދަތީ މިނިވަންކަން ނިގުޅައިގަތުން: އިނގިރޭސި އިސްތިއުމާރީ ބާރުން ދިވެހިރާއްޖެ ބައްޓަންކުރި ގޮތް، 1883-1887",
+      "edition": "dv",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6221",
+      "label": "އަލިތައް ފެނުނު ރޭ ދިޔޯގެ ކުޅިވަރު – ހިތަދޫ ކޯއްޓޭގެ ހަވާދިސްނާމާ!؟",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6231",
+      "label": "ފޮއްޅަވައި މުއާހަދާގެ ޑިޕްލޮމެޓިކް އަސާސްތަކާ ގުޅޭގޮތުން، ޔޫކޭގެ ފޮރިން ސެކްރެޓަރީގެ ކިބައިން ސާފުކުރުމަށް އެދި “ޕެން ފޯ ރައިޓްސް” ސުވާލު ހުށަހަޅައިފި",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6232",
+      "label": "ފޮއްޅަވައި މުޢާހަދާގެ ޤާނޫނީ އަސާސްތަކާ ބެހޭގޮތުން އިނގިރޭސިވިލާތުގެ އެޓާނީ ޖެނެރަލްގެ އަރިހުން ސާފުކޮށްދިނުމަށް އެދި، “ޕެން ފޯ ރައިޓްސް” އިން ސުވާލު ހުށަހަޅައިފި",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6227",
+      "label": "ޗާގޯސް ރެފިއުޖީ ގްރޫޕްގެ ލަންޑަން ދަތުރު: ފޮއްޅަވައި އިނގިރޭސި އިސްތިއުމާރުން މިނިވަންވުމާ ބެހޭގޮތުން އުފެދޭ ސުވާލުތައް އިތުރުވެއްޖެ",
+      "edition": "dv",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6223",
+      "label": "މުއިއްޒު ވިދާޅުވާ “ވިއްކާލި ކަނޑު” ހޯދުމަކީ، ކަނޑުގެ ސަރަހައްދީ އިމަށްވުރެ ފުޅާ މައްސަލައެއް",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6236",
+      "label": "ފޮއްޅަވަޔާއި (ޗާގޯސް)، އިސްތިޢުމާރު ނައްތާލުމާއި، ބައިނަލްއަގުވާމީ ނިޒާމުގެ ނަޒާހަތްތެރިކަމާ ގުޅޭގޮތުން އެމެރިކާގެ ރައީސް ޑޮނަލްޑް ޖޭ. ޓްރަމްޕަށް ލިޔުނު ހުޅުވާލެވިފައިވާ ސިޓީގެ ތަރުޖަމާ",
+      "edition": "dv",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "6235",
+      "label": "ފޯޅަވަހީގެ މައްޗަށް އިނގިރޭސި ސިޔާދަތު އޮތްކަމަށް އިޢުތިރާފުވީ މޮރިޝަސްއެވެ. ދިވެހިރާއްޖެއަކުން ދުވަހަކުވެސް އެކަމަކަށް އެއްބަހެއް ނުވެއެވެ.",
+      "edition": "dv",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "6246",
+      "label": "އައި.އޯ.ޓީ.ސީ ގައި މޮރިޝަސްއިން ކުޅުނު ޗަރުކޭސް: ފޯޅަވަހީގައި ދިވެހިރާއްޖޭގެ ގާނޫނީ މަސްލަހަތު އޮތްކަން އަންގާ ރާއްޖެއިން ފިޔަވަޅު އެޅި ސަބަބު",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6245",
+      "label": "ނޫސްބަޔާން: ދިވެހިރާއްޖޭގެ ޚާރިޖީ ވަޒީރު އިންޑިޔާއަށް ކުރައްވާ ރަސްމީ ދަތުރުފުޅާ ދިމާކޮށް، ޗާގޯސްއާ ގުޅޭގޮތުން އިންޑިޔާގެ އެކްސްޓަރނަލް އެފެއާޒް މިނިސްޓްރީގެ ތަރުޖަމާނު ދެއްކި ވާހަކަ ވަގުތުން ސާފުކޮށްދިނުމަށް ގޮވާލުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "6243",
+      "label": "އިނގިރޭސިވިލާތާ ދެކޮޅަށް މޮރިޝަސް ހުށަހެޅި މައްސަލައަކުން ރާއްޖޭގެ ކަނޑުގެ ޗާޓަށް ބަދަލު އައުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6248",
+      "label": "ތާރީޚުން ފަރުދާއެއް ކެހިގެންދާއިރު: ފެރޭތަ އާއި ފޯޅަވަހި، އަދި ދިވެހިންނާއި ވިލާތުގެ ކަނޑުފޭރޭ މީހުންނާ ދެމެދު ހިނގި ވަގު ހަނގުރާމަ",
+      "edition": "dv",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6239",
+      "label": "ފޯޅަވަހީގެ އެއްބަސްވުމާ ދިވެހި ސަރުކާރު ރަސްމީކޮށް ދެކޮޅު ހަދައިފި: ނަމަވެސް ކުރިއަށްދާނެ ގޮތުގެ އިސްތިރާޖީ ސިޔާސަތެއް ނެތް!",
+      "edition": "dv",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "6240",
+      "label": "ފޯޅަވަހި އެއްބަސްވުމުގައި އިންސާނީ ޙައްޤުތަކާއި ގުޅޭ ކަންބޮޑުވުންތަކެއް ހުރިކަން ފާހަގަކޮށް، މުތާލިއާ ކުރުމަށްޓަކައި ޚާރިޖީ ކަންކަމާ ބެހޭ ކޮމިޓީއަށް ބަދަލުކުރިކަން އެގިއްޖެ",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6260",
+      "label": "ޠަބަޢީ ރަށްވެހީންގެ ނަމުގައި އުފަން ވަޒަނަށް އެނބުރި ދިއުމަށް، ފޯޅަވަހީގެ އިސްތިޢުމާރީ ބީރަށްވެހީން އަނބުރާ ކޯޓަށް",
+      "edition": "dv",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "6251",
+      "label": "ފޯޅަވައްސާއި، ކޯޓުތަކާއި، ޚިޔާލީ ފޮލާގެ ސިޔާސަތު: ފޯޅަވަހި ހޯދުމުގެ ނަމުގައި ސިޔާސީ ބޭނުމަށް ދައްކާ ވާހަކަތަކާއި، ރޭވުންތެރިސިޔާސަތު ވަކިކޮށް ދެނެގަތުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "6257",
+      "label": "ބައިނަލްއަޤްވާމީ ޤާނޫނުގައި ޠަބައީ ރަށްވެހީންނާއި އިސްތިޢުމާރީ ބީރަށްވެހީންގެ ތަފާތު – ފޯޅަވަހީގެ ތާރީޚީ ރަށްވެހީންނާއި، އަމިއްލަ އިޚްތިޔާރުގައި ގޮތް ނިންމުމުގެ ޙައްޤާ ގުޅޭ ޤާނޫނީ ނަތީޖާތައް",
+      "edition": "dv",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6254",
+      "label": "ސިޔާސީ ގުޅުން ކަނޑާލުމަކީ ބައިނަލްއަގުވާމީ ގާނޫނުތައް މެދުކެނޑޭ ކަމެއް ނޫން: މޮރިޝަސްގެ ކޮމިއުނިކޭއަށް ދިވެހި މަދަނީ އިސްނެގުމެއްގެ ރައްދު (27 ފެބްރުއަރީ 2026)",
+      "edition": "dv",
+      "type": "article",
+      "category": "statements"
+    },
+    {
+      "id": "6259",
+      "label": "ވެސްޓްމިންސްޓަރުގެ ތިއޭޓަރާއި ހޭގްގެ ޤާނޫނު: ފޯޅަވަހީގެ މައްސަލަ އދ. ގައި އަލުން ހުޅުވާލުމަށް ދިވެހިރާއްޖެއަށް އޮތް ޤާނޫނީ މަގު",
+      "edition": "dv",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6253",
+      "label": "ފޯޅަވަހީގެ މައްސަލައިގައި ބޭނުންވަނީ ގާނޫނީ ހަމަތަކުގެ މަތިން އިސްތިއުމާރު ނިމުމަކަށް ގެނައުމުގެ އިޖުރާއަތެއް – ދެ ގައުމެއްގެ ދެމެދުގައި ނިންމާލާ ނިންމުމެއް ނޫން",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6265",
+      "label": "މިސްލީ މެންޑަރިން ހަތަރު މީހުންނާ އެކު ފޯޅަވައްސަށް އަރައިފި: ސިޔާސީ ނުތަނަވަސްކަން އިތުރުވެ، މޮރިޝަސްގެ އެއްބަސްވުން އަލުން މުރާޖައާކުރަނީ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6263",
+      "label": "ފޯޅަވަހި ޕޮލްވާރާއަށްވެ، ޕޮލްވާރާ ޗާގޯސްއަށް ވުން: އިސްތިޢުމާރީން ރަށްރަށް ގެއްލުވާލުމާއި، އެ ރަށްރަށުގެ އާބާދީތައް ފޮހެލުމުގެ ތެރެއިން …",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6271",
+      "label": "ފޯޅަވަހި ހަވާލުކުރުމުގެ ބިލް ވޯޓަކާއި ނުލާ، އިނގިރޭސި މަތި ގެއިން ފާސްވެއްޖެ",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6267",
+      "label": "ފޯޅަވަހި އެއްބަސްވުން އިނގިރޭސި މަތިގެއިން ފާހެއް ނުވި، ލޯޑުން ހަތަރު އެތިފަހަރު ޖަހާ ލޭބާ ސަރުކާރު ބަލި ކޮށްފި",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6269",
+      "label": "ފޯޅަވަހި އެއްބަސް ވުމަށް އިނގިރޭސިން ޢަމަލު ކުރުން ލާޒިމުވާނެ ޤާނޫނެއް ފާސްކުރަން އުޅޭތީ، މައްސަލަ ދުނިޔޭގެ ސަމާލުކަމަށް ގެނައުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6272",
+      "label": "ފޯޅަވަހީގެ މައްސަލައިގާ ހުޅުވުނީ ހަނި ދޮރެއް ނޫން! އަދި އެ ދޮރު ބަންދުވުމުގެ ފުރުޞަތު ދެން ވަރަށް ކުޑަވާނެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "6281",
+      "label": "އިނގިރޭސި – މޮރިޝަސް އެއްބަސްވުން ތަންފީޒު ނުކުރުމަށް އދ. އިން ގޮވާލައިފި! ފޯޅަވަހި ހޯދުމުގެ ދޮރު ދިވެހިރާއްޖެއަށް ހުޅުވިއްޖެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6284",
+      "label": "ޚާއްޞަ ރިޕޯޓް: ފޯޅަވަހި މައްސަލައިގާ އިންޑިއާގެ ސިޔާސަތު މުޠާލިއާ ކުރުމަށް ރާއްޖެއިން ގޮވާލަން ޖެހޭ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "research"
+    },
+    {
+      "id": "6278",
+      "label": "މުހިއްމު ޚަބަރު: މޮރިޝަސްގެ ޤާނޫނުލް އުޤޫބާތުގެ ސެކްޝަން 76-ބީ އުވާލައިފި",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6277",
+      "label": "ދިވެހިރާއްޖެއާއި ފޯޅަވަހި، މައްސަލައިން އެކަހަރި ކުރެވިފައި ވުމުން އދ. ގެ ޤަރާރު ނަމްބަރު 2066 ތަޞްޙީޙީ ޤަރާރަކުން ބާޠިލު ކުރަން ޖެހޭ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6275",
+      "label": "އަވަސް ލިޔުން: ކާލްސްބާގް ރިޖު އިންޑިއާއަށް ހިބައިން ދިނީކަމުގެ ވަހުމް!",
+      "edition": "dv",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "6283",
+      "label": "ދުސްތޫރީ ބޮޑު އޮޅުވާލުން – 1982 ގައި މޮރިޝަސްގެ ސަރަޙައްދުގައި ފޯޅަވަހި ހިމެނުން",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6287",
+      "label": "އިންޑިއާއިން ފޯޅަވަހީގައި ސެޓަލައިޓް އިސްޓޭޝަނެއް އަޅާކަށް ނުއުޅޭ، ނުވެސް އެޅޭނެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "6293",
+      "label": "ލަންކަސްޓަރ ހައުސްގެ ބިރުވެރި ޑައިރީ – ފޯޅަވަހި ރާއްޖެއާ ވަކިކުރުމަށް ހެދި ހިންތާގައި މޮރިޝަސްގެ ހިއްސާ",
+      "edition": "dv",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6289",
+      "label": "ފޯޅަވަހީގެ ދިވެހިން ނައްތާލި އަނިޔާވެރި ހާދިސާ – ފަހުން، ދިވެހި ސަރުކާރަށް މަޖުބޫރު ކޮށްގެން ހެކި އަންދާލުން!",
+      "edition": "dv",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6296",
+      "label": "إِعَادَةُ “فَوْلَهَوَاهِي” (أَرْخَبِيلِ تَشَاغُوس): سِجِلُّ “الِاحْتِجَاجِ الصَّامِتِ” لِلْحُكُومَةِ المَالْدِيفِيَّةِ عَبْرَ عُهُودِ الرُّؤَسَاءِ الْمُتَعَاقِبَةِ",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6295",
+      "label": "އދ. ގެ ޤަރާރު 1541 ގެ އަލީގައި: ދިވެހި ސަރުކާރު ލައްވާ ކޮނޑު އޮތް ފުރޯ ވަލުން ހޯދަން ނުޖައްސާށެވެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "legal"
+    },
+    {
+      "id": "6291",
+      "label": "ފޯޅަވަހި އަނބުރާ ހޯދުމަށް ދިވެހިރާއްޖެއިން ސިޔާސީ ގޮތުންނާއި ޤާނޫނީ ގޮތުން އެޅެން ހުރި ބާރުގަދަ ފިޔަވަޅުތައް!",
+      "edition": "dv",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "6302",
+      "label": "އަލުން ޢަޒުމް އާކުރަމުން…",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6308",
+      "label": "މޮރިޝަސްއާ ފޯޅަވަހި ހަވާލުކުރާ ދުވަހުގެ ފަހުދުވަސް",
+      "edition": "dv",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6304",
+      "label": "ފޯޅަވައްސަކީ، އިސްލާމީ ދިވެހިރާއްޖޭގެ މިލްކު ތަނެކެވެ.",
+      "edition": "dv",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6306",
+      "label": "ފޯޅަވަހި އަނބުރާ ހޯދުމަށް: އެކި ރައީސުންގެ ޒަޢާމަތުގައި، ދިވެހި ސަރުކާރުން ކުރަމުން އަންނަ ހިމޭން އިހްތިޖާޖުގެ ސިލްސިލާ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "advocacy"
+    },
+    {
+      "id": "6300",
+      "label": "އިސްތިޢުމާރީން އަތުލި ފޯޅަވަހި ހޯދާނީވެސް ހަމަ ދިވެހީންނެވެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6299",
+      "label": "ފޯޅަވަހި ލިބޭނީ ކޮންއިރަކުންތޯއެވެ؟ މީގެ ކުރިން އދ ގެ ތެރެއިން މިފަދަ މައްސަލަތައް އަނބުރާ އަނެއްކޮޅަށް ޖަހާފަވޭތޯއެވެ؟",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6315",
+      "label": "އެންމެ ފަހުގެ ފޯޅަވަހި ފޯރަމް: ރޭވުންތެރި ސިޔާސަތާއި، ތާރީޚާއި، ސައިންސްގެ ނަޒަރުން ފޯޅަވަހީގެ މައްޗަށް ބަލާލުން!",
+      "edition": "dv",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6311",
+      "label": "ދިވެހީންގެ އަޑު އިއްވާށެވެ! ފޯޅަވަހި ހޯދަން އިނގިރޭސިންނާއި ދެކޮޅަށް ދިވެހިން މިހާތަނަށް ތެދުވެފަ ނެތީ ކީއްވެތޯ ބުނެދޭށެވެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "campaign"
+    },
+    {
+      "id": "6317",
+      "label": "އެސިޓީގައި ވަނީ ކީކޭތޯ ލަފާ ކޮށްލުން! ފޯޅަވަހި ހޯދުމުގެ ފުރުޞަތު ނުގެއްލޭ، ނުވެސް ގެއްލޭނެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "updates"
+    },
+    {
+      "id": "6320",
+      "label": "ދިވެހިރާއްޖެއަށް ފުރިހަމަ މިނިވަންކަމެއް އަދި ނުލިބެއެވެ!",
+      "edition": "dv",
+      "type": "article",
+      "category": "history"
+    },
+    {
+      "id": "6318",
+      "label": "ދިވެހީންނަށް ދެން ފޯޅަވަހި ގެއްލުނީތަ؟",
+      "edition": "dv",
+      "type": "article",
+      "category": "opinion"
+    },
+    {
+      "id": "6313",
+      "label": "ފޯޅަވައްސަކީ ފެށުނީއްސުރެވެސް ދިވެހީންގެ ތަނެކެވެ.",
+      "edition": "dv",
+      "type": "article",
+      "category": "history"
+    }
+  ],
+  "payment_enabled": false,
+  "token": "1796653241.5bc058e8a883d11452621fa4fdc4cadd0e7f13ea924bc67332a5b86e603bd44d"
+}

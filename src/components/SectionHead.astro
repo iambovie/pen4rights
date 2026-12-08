@@ -1,0 +1,14 @@
+---
+import { ICONS } from '../lib/site';
+
+interface Props {
+  title: string;
+  lead?: string;
+  link?: { href: string; label: string };
+}
+const { title, lead, link } = Astro.props;
+---
+<div class="section-head">
+  <div><h2>{title}</h2>{lead && <p>{lead}</p>}</div>
+  {link && <a class="more" href={link.href}>{link.label} <Fragment set:html={ICONS.arrow} /></a>}
+</div>

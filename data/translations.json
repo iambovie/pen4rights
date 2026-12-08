@@ -1,0 +1,299 @@
+{
+  "_about": "English <-> Dhivehi article pairs used for the language switch and hreflang links. status: known = linked on the original site; checked = titles compared and confirmed; likely = probable match, please verify. Delete an entry to unlink it, or add {\"en\": slug, \"dv\": slug} to link more. Titles are for reference only.",
+  "pairs": [
+    {
+      "en": "protected-then-claimed",
+      "dv": "dhivehi-protected-then-claimed",
+      "status": "known",
+      "en_title": "Protected, Then Claimed – How France Turned Its Protection of the Maldives into a Claim to Folhlhavai (Chagos)",
+      "dv_title": "ފަރަންސޭސިވިލާތުން ދިވެހިރާއްޖެއަށް ދިން ހިމާޔަތް ފޯޅަވައްސަށް ކުރި ދައުވާއަކަށް ބަދަލުވެގެންދިޔަ ގޮތް"
+    },
+    {
+      "en": "beyond-the-baselines-folhlhavai-constitutional-territory",
+      "dv": "dhivehi-beyond-baselines-folhlhavai-constitutional-territory",
+      "status": "known",
+      "en_title": "Beyond the Baselines: Why Folhlhavai (Chagos) Belongs Within the Constitutional Territory of the Maldives",
+      "dv_title": "ބޭސްލައިންތަކުގެ ބޭރަށް: ފޮއްޅަވައިއަކީ ދިވެހިރާއްޖޭގެ ދުސްތޫރީ ސަރަހައްދުކަމަށް ޤާނޫނު އަސާސީ ބަޔާން ކުރޭ!"
+    },
+    {
+      "en": "a-name-without-a-place-the-conceicao-wreck-and-the-peros-banhos-label",
+      "dv": "dhivehi-2026-11-03-01",
+      "status": "known",
+      "en_title": "A Name Without a Place: The Conceição wreck and the Peros Banhos label",
+      "dv_title": "ތަނެއް ނެތި ނަމެއް: ކޮންސެއިސާއޯ ނައު އުރުނު ފަރާއި ޕެރޯސް ބަންހޯސްގެ ނަން ރާއްޖޭގެ ކަންދޫ އަތޮޅަށް ބަދަލުކުރުމުގެ އޮޅުވާލުން"
+    },
+    {
+      "en": "the-missing-deed-to-folhlhavai-chagos-archipelago",
+      "dv": "dhivehi-2026-10-14-02",
+      "status": "known",
+      "en_title": "The Missing Deed to Folhlhavai (Chagos Archipelago)",
+      "dv_title": "ފޮއްޅަވައިގެ މައްޗަށް ފަރަންސޭސި މިލްކުވެރިކަން އޮތްކަމުގެ ގެއްލިފައިވާ ލިޔުން"
+    },
+    {
+      "en": "was-folhlhavai-chagos-archipelago-ever-transferred-to-britain-re-examining-the-legal-foundation-of-british-rule",
+      "dv": "dhivehi-2026-10-06-03",
+      "status": "checked",
+      "en_title": "Was Folhlhavai (Chagos Archipelago) Ever Transferred to Britain? Re-examining the Legal Foundation of British Rule",
+      "dv_title": "ފަރަންސޭސިން ފޮއްޅަވައި އިނގިރޭސިންނާ ހަވާލު ކުރިތޯ – އެތާގައި ހިންގާ އިނގިރޭސި ވެރިކަމުގެ ގާނޫނީ ބިންގާ އަލުން މުރާޖައާ ކުރުން"
+    },
+    {
+      "en": "who-audits-the-experts-why-order-matters-in-the-folhlhavai-sovereignty-case",
+      "dv": "dhivehi-2026-09-12-04",
+      "status": "checked",
+      "en_title": "Who Audits the Experts? Why Order Matters in the Folhlhavai Sovereignty Case",
+      "dv_title": "ފޮއްޅަވައި ދައުވާގައި އެކްސްޕާޓުންގެ މަސައްކަތް އޯޑިޓް ކުރާނީ ކާކު؟"
+    },
+    {
+      "en": "unga-81-and-folhlhavai-chagos-archipelago-the-maldives-has-a-september-window-it-cannot-afford-to-waste",
+      "dv": "dhivehi-2026-09-07-05",
+      "status": "checked",
+      "en_title": "UNGA 81 and Folhlhavai (Chagos Archipelago): The Maldives Has a September Window It Cannot Afford to Waste",
+      "dv_title": "އދ. ގެ 81 ވަނަ ޢާންމު މަޖިލީސް: ރާއްޖެއަށް ގެއްލުވާލެވެން ނެތް ސެޕްޓެމްބަރުގެ ފުރުޞަތު"
+    },
+    {
+      "en": "silence-is-not-a-deed-of-surrender-why-estoppel-and-acquiescence-do-not-foreclose-the-folhlhavai-chagos-claim",
+      "dv": "dhivehi-2026-09-03-06",
+      "status": "checked",
+      "en_title": "Silence Is Not a Deed of Surrender: Why Estoppel and Acquiescence Do Not Foreclose the Folhlhavai (Chagos) Claim",
+      "dv_title": "ހިމޭނުން އޮތުމަކީ އަމާންދިން ކަމުގެ ސޮޔެއް ނޫން: ފޮއްޅަވައިގެ ދައުވާގައި “އެކްއީސެންސް” އާއި “އެސްޓޮޕެލް” އިން ހުރަސްނޭޅޭނެ ސަބަބުތައް"
+    },
+    {
+      "en": "beyond-the-itlos-boundary-why-the-maldives-must-address-the-antecedent-title-to-folhlhavai",
+      "dv": "dhivehi-2026-08-30-07",
+      "status": "checked",
+      "en_title": "Beyond the ITLOS Boundary: Why the Maldives Must Address the Antecedent Title to Folhlhavai (Chagos Archipelago)",
+      "dv_title": "އިޓްލޮސް (ITLOS) ގެ ބައުންޑަރީން ބޭރަށް: ފޮއްޅަވައިގެ މައްޗަށް ދިވެހިރާއްޖެއަށް އޮތް އިހުގެ މިލްކުވެރިކަމުގެ ހައްޤާ މެދު ދައުވާ ކުރަންޖެހޭ ސަބަބު"
+    },
+    {
+      "en": "uk-foreign-office-responds-to-pen-for-rights-on-folhlhavai-chagos-archipelago-maintains-sovereignty-is-a-uk-mauritius-matter-and-rejects-cerd-decision-1-2025",
+      "dv": "dhivehi-2026-08-27-08",
+      "status": "checked",
+      "en_title": "UK Foreign Office Responds to Pen for Rights on Folhlhavai (Chagos Archipelago): Maintains Sovereignty Is a UK–Mauritius Matter and Rejects CERD Decision 1 (2025)",
+      "dv_title": "ފޮއްޅަވައިގެ މައްސަލާގައި ‘ޕެން ފޯ ރައިޓްސް’ އަށް އިނގިރޭސި ފޮރިން އޮފީހުން ދިން ޖަވާބު: މައްސަލައަކީ އިނގިރޭސިވިލާތާއި މޮރިޝަސްއާ ދެމެދު ކަމެއް – ސާޑް (CERD) އިން ގެންގުޅުނު އުސޫލާ މެދު އިނގިރޭސިންގެ ޝަކުވާ"
+    },
+    {
+      "en": "kola-island-the-gola-people-and-golaavahi-in-the-maldives-reconsidering-the-historical-identity-of-foalhavahi-diego-garcia",
+      "dv": "dhivehi-2026-08-25-09",
+      "status": "checked",
+      "en_title": "Kola Island, the Gola People and Golaavahi in the Maldives: Reconsidering the Historical Identity of Foalhavahi (Diego Garcia)",
+      "dv_title": "ކޮލާ ޖަޒީރާއާއި، ގޮލާ މީހުން: ގޮލާވެހި އާއި ފޯޅަވަހީގެ ތާރީޚީ ފާހަގަތަކުގެ މައްޗަށް އަލުން ބަލާލުމެއް"
+    },
+    {
+      "en": "from-golaavehi-to-foalhavahi-phonetic-evidence-and-the-lost-toponymy-of-folhlhavai-chagos",
+      "dv": "dhivehi-2026-08-20-10",
+      "status": "checked",
+      "en_title": "From Golaavehi to Foalhavahi: Phonetic Evidence and the Lost Toponymy of Folhlhavai (Chagos)",
+      "dv_title": "ގޮލާވެހި އަކީ ފޯޅަވަހި ކަމުގެ ހެކި: ފޮއްޅަވައިގެ ގެއްލިފައިވާ ނަންތައް ހޯދުމުގެ ދިރާސާގެ އަލީގައި"
+    },
+    {
+      "en": "folhlhavai-the-maldives-must-decide-what-case-it-is-actually-making",
+      "dv": "dhivehi-2026-08-07-11",
+      "status": "checked",
+      "en_title": "Folhlhavai: The Maldives Must Decide What Case It Is Actually Making",
+      "dv_title": "ފޮއްޅަވައި: ދިވެހިރާއްޖެއިން ވަކާލާތުކުރާ މައްސަލައާއި، އެ މައްސަލައިގެ ދަޢުވާ ހުށަހަޅާނެ ކޯޓު އެޓާނީ ޖެނެރަލްގެ އޮފީހަށް އެނގިފައި އޮތުން މުހިންމު"
+    },
+    {
+      "en": "writing-away-sovereignty-constitutional-theory-political-crisis-and-the-colonial-construction-of-the-maldives-1883-1887",
+      "dv": "dhivehi-2026-07-26-13",
+      "status": "checked",
+      "en_title": "Writing Away Sovereignty: Constitutional Theory, Political Crisis, and the Colonial Construction of the Maldives, 1883–1887",
+      "dv_title": "އެޗްސީޕީ ބެލްގެ ގަލަމުން ރާއްޖޭގެ ސިޔާދަތީ މިނިވަންކަން ނިގުޅައިގަތުން: އިނގިރޭސި އިސްތިއުމާރީ ބާރުން ދިވެހިރާއްޖެ ބައްޓަންކުރި ގޮތް، 1883-1887"
+    },
+    {
+      "en": "the-night-the-lights-came",
+      "dv": "dhivehi-2026-07-08-14",
+      "status": "checked",
+      "en_title": "The Night the Lights Came",
+      "dv_title": "އަލިތައް ފެނުނު ރޭ ދިޔޯގެ ކުޅިވަރު – ހިތަދޫ ކޯއްޓޭގެ ހަވާދިސްނާމާ!؟"
+    },
+    {
+      "en": "pen-for-rights-seeks-clarification-from-uk-foreign-secretary-on-the-diplomatic-process-behind-the-proposed-uk-mauritius-folhlhavai-chagos-treaty",
+      "dv": "dhivehi-2026-07-02-15",
+      "status": "checked",
+      "en_title": "Pen for Rights Seeks Clarification from UK Foreign Secretary on the Diplomatic Process Behind the Proposed UK–Mauritius Folhlhavai (Chagos) Treaty",
+      "dv_title": "ފޮއްޅަވައި މުއާހަދާގެ ޑިޕްލޮމެޓިކް އަސާސްތަކާ ގުޅޭގޮތުން، ޔޫކޭގެ ފޮރިން ސެކްރެޓަރީގެ ކިބައިން ސާފުކުރުމަށް އެދި “ޕެން ފޯ ރައިޓްސް” ސުވާލު ހުށަހަޅައިފި"
+    },
+    {
+      "en": "pen-for-rights-seeks-clarification-from-uk-attorney-general-on-the-legal-basis-of-the-proposed-uk-mauritius-folhlhavai-chagos-treaty",
+      "dv": "dhivehi-2026-06-29-16",
+      "status": "checked",
+      "en_title": "Pen for Rights Seeks Clarification from UK Attorney General on the Legal Basis of the Proposed UK–Mauritius Folhlhavai (Chagos) Treaty",
+      "dv_title": "ފޮއްޅަވައި މުޢާހަދާގެ ޤާނޫނީ އަސާސްތަކާ ބެހޭގޮތުން އިނގިރޭސިވިލާތުގެ އެޓާނީ ޖެނެރަލްގެ އަރިހުން ސާފުކޮށްދިނުމަށް އެދި، “ޕެން ފޯ ރައިޓްސް” އިން ސުވާލު ހުށަހަޅައިފި"
+    },
+    {
+      "en": "chagossian-delegations-london-visit-highlights-growing-questions-over-representation-and-decolonisation",
+      "dv": "dhivehi-2026-06-17-17",
+      "status": "checked",
+      "en_title": "Chagossian Delegation’s London Visit Highlights Growing Questions Over Representation and Decolonisation",
+      "dv_title": "ޗާގޯސް ރެފިއުޖީ ގްރޫޕްގެ ލަންޑަން ދަތުރު: ފޮއްޅަވައި އިނގިރޭސި އިސްތިއުމާރުން މިނިވަންވުމާ ބެހޭގޮތުން އުފެދޭ ސުވާލުތައް އިތުރުވެއްޖެ"
+    },
+    {
+      "en": "muizzu-says-the-sold-sea-has-been-recovered-the-real-dispute-however-is-much-larger-than-a-maritime-boundary",
+      "dv": "dhivehi-2026-06-15-18",
+      "status": "checked",
+      "en_title": "Muizzu Says the “Sold Sea” Has Been Recovered. The Real Dispute, However, Is Much Larger Than a Maritime Boundary",
+      "dv_title": "މުއިއްޒު ވިދާޅުވާ “ވިއްކާލި ކަނޑު” ހޯދުމަކީ، ކަނޑުގެ ސަރަހައްދީ އިމަށްވުރެ ފުޅާ މައްސަލައެއް"
+    },
+    {
+      "en": "an-open-letter-to-president-donald-j-trump-on-folhlhavai-chagos-decolonisation-and-the-integrity-of-the-international-order",
+      "dv": "dhivehi-2026-06-10-19",
+      "status": "checked",
+      "en_title": "An Open Letter to President Donald J. Trump on Folhlhavai (Chagos), Decolonisation, and the Integrity of the International Order",
+      "dv_title": "ފޮއްޅަވަޔާއި (ޗާގޯސް)، އިސްތިޢުމާރު ނައްތާލުމާއި، ބައިނަލްއަގުވާމީ ނިޒާމުގެ ނަޒާހަތްތެރިކަމާ ގުޅޭގޮތުން އެމެރިކާގެ ރައީސް ޑޮނަލްޑް ޖޭ. ޓްރަމްޕަށް ލިޔުނު ހުޅުވާލެވިފައިވާ ސިޓީގެ ތަރުޖަމާ"
+    },
+    {
+      "en": "it-was-mauritius-that-acquiesced-to-british-sovereignty-over-chagos-the-maldives-never-did",
+      "dv": "dhivehi-2026-05-19-20",
+      "status": "checked",
+      "en_title": "It Was Mauritius That Acquiesced to British Sovereignty Over Chagos. The Maldives Never Did.",
+      "dv_title": "ފޯޅަވަހީގެ މައްޗަށް އިނގިރޭސި ސިޔާދަތު އޮތްކަމަށް އިޢުތިރާފުވީ މޮރިޝަސްއެވެ. ދިވެހިރާއްޖެއަކުން ދުވަހަކުވެސް އެކަމަކަށް އެއްބަހެއް ނުވެއެވެ."
+    },
+    {
+      "en": "mauritius-iotc-chagos-gambit-why-the-maldives-moved-first-to-assert-its-legitimate-interest-in-the-future-status-and-governance-of-chagos-or-foalhavahi",
+      "dv": "dhivehi-2026-05-15-21",
+      "status": "checked",
+      "en_title": "Mauritius’ IOTC Chagos Gambit: Why the Maldives Moved First to Assert Its Legitimate Interest in the Future Status and Governance of Chagos, or Foalhavahi",
+      "dv_title": "އައި.އޯ.ޓީ.ސީ ގައި މޮރިޝަސްއިން ކުޅުނު ޗަރުކޭސް: ފޯޅަވަހީގައި ދިވެހިރާއްޖޭގެ ގާނޫނީ މަސްލަހަތު އޮތްކަން އަންގާ ރާއްޖެއިން ފިޔަވަޅު އެޅި ސަބަބު"
+    },
+    {
+      "en": "statement-indias-chagos-declaration-during-maldivian-foreign-ministers-visit-demands-immediate-clarification",
+      "dv": "dhivehi-2026-05-12-22",
+      "status": "checked",
+      "en_title": "STATEMENT: India’s Chagos Declaration During Maldivian Foreign Minister’s Visit Demands Immediate Clarification",
+      "dv_title": "ނޫސްބަޔާން: ދިވެހިރާއްޖޭގެ ޚާރިޖީ ވަޒީރު އިންޑިޔާއަށް ކުރައްވާ ރަސްމީ ދަތުރުފުޅާ ދިމާކޮށް، ޗާގޯސްއާ ގުޅޭގޮތުން އިންޑިޔާގެ އެކްސްޓަރނަލް އެފެއާޒް މިނިސްޓްރީގެ ތަރުޖަމާނު ދެއްކި ވާހަކަ ވަގުތުން ސާފުކޮށްދިނުމަށް ގޮވާލުން"
+    },
+    {
+      "en": "when-a-case-against-the-united-kingdom-rewrites-the-maldives-map",
+      "dv": "dhivehi-2026-05-07-23",
+      "status": "checked",
+      "en_title": "When a Case Against the United Kingdom Rewrites the Maldives’ Map",
+      "dv_title": "އިނގިރޭސިވިލާތާ ދެކޮޅަށް މޮރިޝަސް ހުށަހެޅި މައްސަލައަކުން ރާއްޖޭގެ ކަނޑުގެ ޗާޓަށް ބަދަލު އައުން"
+    },
+    {
+      "en": "when-the-mask-falls-fereithaa-foalhavahi-and-the-hidden-maritime-war-in-the-indian-ocean",
+      "dv": "dhivehi-2026-04-21-24",
+      "status": "checked",
+      "en_title": "When the Mask Falls: Fereithaa, Foalhavahi, and the Hidden Maritime War in the Indian Ocean",
+      "dv_title": "ތާރީޚުން ފަރުދާއެއް ކެހިގެންދާއިރު: ފެރޭތަ އާއި ފޯޅަވަހި، އަދި ދިވެހިންނާއި ވިލާތުގެ ކަނޑުފޭރޭ މީހުންނާ ދެމެދު ހިނގި ވަގު ހަނގުރާމަ"
+    },
+    {
+      "en": "uk-parliamentary-scrutiny-of-the-chagos-agreement-raises-human-rights-concerns-while-broader-questions-move-to-foreign-affairs-review",
+      "dv": "dhivehi-2026-03-21-26",
+      "status": "checked",
+      "en_title": "UK Parliamentary Scrutiny of the Chagos Agreement Raises Human Rights Concerns While Broader Questions Move to Foreign Affairs Review",
+      "dv_title": "ފޯޅަވަހި އެއްބަސްވުމުގައި އިންސާނީ ޙައްޤުތަކާއި ގުޅޭ ކަންބޮޑުވުންތަކެއް ހުރިކަން ފާހަގަކޮށް، މުތާލިއާ ކުރުމަށްޓަކައި ޚާރިޖީ ކަންކަމާ ބެހޭ ކޮމިޓީއަށް ބަދަލުކުރިކަން އެގިއްޖެ"
+    },
+    {
+      "en": "indigenous-peoples-and-settler-communities-in-international-law-the-historical-formation-of-the-foalhavahi-settler-community-and-the-legal-consequences-for-self-determination",
+      "dv": "dhivehi-2026-03-10-29",
+      "status": "checked",
+      "en_title": "Indigenous Peoples and Settler Communities in International Law: The Historical Formation of the Foalhavahi Settler Community and the Legal Consequences for Self-Determination",
+      "dv_title": "ބައިނަލްއަޤްވާމީ ޤާނޫނުގައި ޠަބައީ ރަށްވެހީންނާއި އިސްތިޢުމާރީ ބީރަށްވެހީންގެ ތަފާތު – ފޯޅަވަހީގެ ތާރީޚީ ރަށްވެހީންނާއި، އަމިއްލަ އިޚްތިޔާރުގައި ގޮތް ނިންމުމުގެ ޙައްޤާ ގުޅޭ ޤާނޫނީ ނަތީޖާތައް"
+    },
+    {
+      "en": "suspension-of-diplomatic-relations-does-not-suspend-international-law-a-civic-response-to-the-communique-of-the-republic-of-mauritius-27-february-2026",
+      "dv": "dhivehi-2026-02-28-30",
+      "status": "checked",
+      "en_title": "Suspension of Diplomatic Relations Does Not Suspend International Law: A Civic Response to the Communiqué of the Republic of Mauritius (27 February 2026)",
+      "dv_title": "ސިޔާސީ ގުޅުން ކަނޑާލުމަކީ ބައިނަލްއަގުވާމީ ގާނޫނުތައް މެދުކެނޑޭ ކަމެއް ނޫން: މޮރިޝަސްގެ ކޮމިއުނިކޭއަށް ދިވެހި މަދަނީ އިސްނެގުމެއްގެ ރައްދު (27 ފެބްރުއަރީ 2026)"
+    },
+    {
+      "en": "theatre-at-westminster-law-at-the-hague-the-lawful-path-for-the-maldives-to-reopen-the-chagos-question-at-the-united-nations",
+      "dv": "dhivehi-2026-02-26-32",
+      "status": "checked",
+      "en_title": "Theatre at Westminster, Law at The Hague: The Lawful Path for the Maldives to Reopen the Chagos Question at the United Nations",
+      "dv_title": "ވެސްޓްމިންސްޓަރުގެ ތިއޭޓަރާއި ހޭގްގެ ޤާނޫނު: ފޯޅަވަހީގެ މައްސަލަ އދ. ގައި އަލުން ހުޅުވާލުމަށް ދިވެހިރާއްޖެއަށް އޮތް ޤާނޫނީ މަގު"
+    },
+    {
+      "en": "chagos-requires-a-lawful-decolonisation-process-not-bilateral-closure",
+      "dv": "dhivehi-2026-02-26-31",
+      "status": "checked",
+      "en_title": "Chagos Requires a Lawful Decolonisation Process – Not Bilateral Closure",
+      "dv_title": "ފޯޅަވަހީގެ މައްސަލައިގައި ބޭނުންވަނީ ގާނޫނީ ހަމަތަކުގެ މަތިން އިސްތިއުމާރު ނިމުމަކަށް ގެނައުމުގެ އިޖުރާއަތެއް – ދެ ގައުމެއްގެ ދެމެދުގައި ނިންމާލާ ނިންމުމެއް ނޫން"
+    },
+    {
+      "en": "statement-on-accelerated-uk-parliamentary-ratification-of-the-chagos-agreement",
+      "dv": "dhivehi-2026-01-04-37",
+      "status": "checked",
+      "en_title": "Statement on Accelerated UK Parliamentary Ratification of the Chagos Agreement",
+      "dv_title": "ފޯޅަވަހި އެއްބަސް ވުމަށް އިނގިރޭސިން ޢަމަލު ކުރުން ލާޒިމުވާނެ ޤާނޫނެއް ފާސްކުރަން އުޅޭތީ، މައްސަލަ ދުނިޔޭގެ ސަމާލުކަމަށް ގެނައުން"
+    },
+    {
+      "en": "cerd-cracks-the-mauritius-narrative-why-the-chagos-door-just-opened-for-the-maldives",
+      "dv": "dhivehi-2025-12-09-39",
+      "status": "checked",
+      "en_title": "CERD Cracks the Mauritius Narrative: Why the Chagos Door Just Opened for the Maldives",
+      "dv_title": "އިނގިރޭސި – މޮރިޝަސް އެއްބަސްވުން ތަންފީޒު ނުކުރުމަށް އދ. އިން ގޮވާލައިފި! ފޯޅަވަހި ހޯދުމުގެ ދޮރު ދިވެހިރާއްޖެއަށް ހުޅުވިއްޖެ!"
+    },
+    {
+      "en": "special-report-indias-decolonisation-narrative-is-a-costume-its-strategic-project-in-the-indian-ocean-is-not",
+      "dv": "dhivehi-2025-11-13-40",
+      "status": "checked",
+      "en_title": "Special Report: India’s Decolonisation Narrative Is a Costume. Its Strategic Project in the Indian Ocean Is Not.",
+      "dv_title": "ޚާއްޞަ ރިޕޯޓް: ފޯޅަވަހި މައްސަލައިގާ އިންޑިއާގެ ސިޔާސަތު މުޠާލިއާ ކުރުމަށް ރާއްޖެއިން ގޮވާލަން ޖެހޭ!"
+    },
+    {
+      "en": "official-statement-on-the-repeal-of-section-76b-of-the-mauritian-criminal-code",
+      "dv": "dhivehi-2025-11-05-41",
+      "status": "checked",
+      "en_title": "Official Statement on the Repeal of Section 76B of the Mauritian Criminal Code",
+      "dv_title": "މުހިއްމު ޚަބަރު: މޮރިޝަސްގެ ޤާނޫނުލް އުޤޫބާތުގެ ސެކްޝަން 76-ބީ އުވާލައިފި"
+    },
+    {
+      "en": "repealing-resolution-2066-xx-correcting-the-uns-decolonisation-defect-and-the-assumptions-that-shaped-it",
+      "dv": "dhivehi-2025-11-04-42",
+      "status": "checked",
+      "en_title": "Repealing Resolution 2066 (XX): Correcting the UN’s Decolonisation Defect and the Assumptions that Shaped It",
+      "dv_title": "ދިވެހިރާއްޖެއާއި ފޯޅަވަހި، މައްސަލައިން އެކަހަރި ކުރެވިފައި ވުމުން އދ. ގެ ޤަރާރު ނަމްބަރު 2066 ތަޞްޙީޙީ ޤަރާރަކުން ބާޠިލު ކުރަން ޖެހޭ!"
+    },
+    {
+      "en": "the-two-great-deceits-how-mauritius-rewrote-its-borders-to-seize-the-sea-the-1982-amendment-behind-the-chagos-claim",
+      "dv": "dhivehi-2025-10-26-44",
+      "status": "checked",
+      "en_title": "The Two Great Deceits: How Mauritius Rewrote Its Borders to Seize the Sea – The 1982 Amendment Behind the Chagos Claim",
+      "dv_title": "ދުސްތޫރީ ބޮޑު އޮޅުވާލުން – 1982 ގައި މޮރިޝަސްގެ ސަރަޙައްދުގައި ފޯޅަވަހި ހިމެނުން"
+    },
+    {
+      "en": "the-horror-diary-of-lancaster-house-mauritius-complicity-in-the-colonial-crime-against-the-maldives-and-chagossians",
+      "dv": "dhivehi-2025-10-20-46",
+      "status": "checked",
+      "en_title": "The Horror Diary of Lancaster House: Mauritius’ Complicity in the Colonial Crime Against the Maldives and Chagossians",
+      "dv_title": "ލަންކަސްޓަރ ހައުސްގެ ބިރުވެރި ޑައިރީ – ފޯޅަވަހި ރާއްޖެއާ ވަކިކުރުމަށް ހެދި ހިންތާގައި މޮރިޝަސްގެ ހިއްސާ"
+    },
+    {
+      "en": "the-first-wrong-how-britain-erased-maldivians-from-chagos-and-buried-the-evidence-in-fire",
+      "dv": "dhivehi-2025-10-15-47",
+      "status": "checked",
+      "en_title": "The First Wrong: How Britain Erased Maldivians from Chagos – and Buried the Evidence in Fire",
+      "dv_title": "ފޯޅަވަހީގެ ދިވެހިން ނައްތާލި އަނިޔާވެރި ހާދިސާ – ފަހުން، ދިވެހި ސަރުކާރަށް މަޖުބޫރު ކޮށްގެން ހެކި އަންދާލުން!"
+    },
+    {
+      "en": "chagos-forum-in-male-brings-history-strategy-and-science-into-focus",
+      "dv": "dhivehi-2025-08-30-57",
+      "status": "checked",
+      "en_title": "Chagos Forum in Malé Brings History, Strategy, and Science Into Focus",
+      "dv_title": "އެންމެ ފަހުގެ ފޯޅަވަހި ފޯރަމް: ރޭވުންތެރި ސިޔާސަތާއި، ތާރީޚާއި، ސައިންސްގެ ނަޒަރުން ފޯޅަވަހީގެ މައްޗަށް ބަލާލުން!"
+    },
+    {
+      "en": "foalhavehi-polvera-and-the-cartographic-reconstitution-of-chagos-colonial-mapping-toponymic-erasure-and-the-maldives-chagos-corridor-1519-1809",
+      "dv": "dhivehi-2026-01-29-34",
+      "status": "likely",
+      "en_title": "Foalhavahi, Polvera, and the Cartographic Reconstitution of Chagos: Colonial Mapping, Toponymic Erasure, and the Maldives–Chagos Corridor (1519–1809)",
+      "dv_title": "ފޯޅަވަހި ޕޮލްވާރާއަށްވެ، ޕޮލްވާރާ ޗާގޯސްއަށް ވުން: އިސްތިޢުމާރީން ރަށްރަށް ގެއްލުވާލުމާއި، އެ ރަށްރަށުގެ އާބާދީތައް ފޮހެލުމުގެ ތެރެއިން …"
+    },
+    {
+      "en": "the-case-the-un-forgot-why-chagos-was-never-listed-and-why-the-maldives-was-silenced",
+      "dv": "dhivehi-2025-09-07-54",
+      "status": "likely",
+      "en_title": "The Case the UN Forgot: Why Chagos Was Never Listed and Why the Maldives Was Silenced",
+      "dv_title": "ފޯޅަވަހި އަނބުރާ ހޯދުމަށް: އެކި ރައީސުންގެ ޒަޢާމަތުގައި، ދިވެހި ސަރުކާރުން ކުރަމުން އަންނަ ހިމޭން އިހްތިޖާޖުގެ ސިލްސިލާ!"
+    },
+    {
+      "en": "chagos-and-the-uns-block-and-overturn-pattern-with-maldivian-rights-back-in-frame",
+      "dv": "dhivehi-2025-09-03-56",
+      "status": "likely",
+      "en_title": "Chagos and the UN’s ‘Block-and-Overturn’ Pattern, with Maldivian Rights Back in Frame",
+      "dv_title": "ފޯޅަވަހި ލިބޭނީ ކޮންއިރަކުންތޯއެވެ؟ މީގެ ކުރިން އދ ގެ ތެރެއިން މިފަދަ މައްސަލަތައް އަނބުރާ އަނެއްކޮޅަށް ޖަހާފަވޭތޯއެވެ؟"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "pen-for-rights-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "content": "python prepare.py",
+    "dev": "python prepare.py && astro dev",
+    "build": "python prepare.py && astro build && pagefind --site site",
+    "preview": "astro preview",
+    "check": "astro check",
+    "pdfs": "node scripts/pdfs.mjs && python scripts/merge_pdfs.py",
+    "deploy": "python scripts/deploy.py --build"
+  },
+  "dependencies": {
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "pagefind": "^1.6.0",
+    "typescript": "^6.0.3"
+  }
+}

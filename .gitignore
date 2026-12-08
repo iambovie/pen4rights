@@ -1,0 +1,36 @@
+# Build output and caches (rebuilt by `npm run build`)
+site/
+.astro/
+.cache/
+node_modules/
+__pycache__/
+*.pyc
+
+# Written by prepare.py on every build
+src/data/
+public/media/
+public/img/
+public/_redirects
+public/_headers
+public/assets/legacy.js
+public/.htaccess
+public/assets/fonts/.htaccess
+
+# Uploads mirrored from WordPress (~300 MB). `python sync.py` downloads them;
+# the GitHub workflow keeps them in its cache instead of in Git.
+data/media/
+
+# Temporary files from sync.py
+*.tmp
+*.part
+
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Article PDFs (npm run pdfs)
+pdf/
+
+# SSH deploy settings (scripts/deploy.py)
+deploy.json

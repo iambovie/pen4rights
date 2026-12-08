@@ -1,0 +1,4 @@
+{
+  "_about": "Hand-written summaries. They replace the automatic excerpt on cards, in search results, RSS, and the page's meta/OG description. Key: \"<lang>/<slug>\" (e.g. \"en/the-missing-deed-to-folhlhavai\" or \"dv/dhivehi-2026-10-14-02\"); a bare slug also works. Keep each one to 1–2 sentences (under ~240 characters). Delete an entry to go back to the automatic excerpt.",
+  "en/example-slug-replace-me": "Write a one- or two-sentence summary here."
+}

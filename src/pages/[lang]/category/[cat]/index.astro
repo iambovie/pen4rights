@@ -1,0 +1,22 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Card from '../../../../components/Card.astro';
+import FilterBar from '../../../../components/FilterBar.astro';
+import { articlesIn, CATEGORIES, LANGS, other, T, type Lang } from '../../../../lib/site';
+
+export const getStaticPaths = () => LANGS.flatMap((lang) => CATEGORIES.map((c) => ({ params: { lang, cat: c.id } })));
+
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const c = CATEGORIES.find((c) => c.id === Astro.params.cat)!;
+const all = await articlesIn(lang);
+const items = all.filter((a) => a.cat === c.id);
+const head = lang === 'en' ? c.long : c.dv;
+---
+<Base lang={lang} title={head} active="articles" altPath={`${other(lang)}/category/${c.id}/`} path={`${lang}/category/${c.id}/`}
+  image={items.find((a) => a.og)?.og}>
+<section class={`page-head cat-head cat-${c.id}`}><div class="wrap"><p class="eyebrow">{t.categories}</p><h1>{head}</h1><p class="lead">{items.length} {t.articlesCount}</p></div></section>
+<section class="wrap block"><FilterBar lang={lang} items={all} active={c.id} links /><div class="grid grid-3">
+  {items.length ? items.map((a) => <Card a={a} lang={lang} />) : <p class="muted">{t.noResults}</p>}
+</div></section>
+</Base>

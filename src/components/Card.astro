@@ -1,0 +1,25 @@
+---
+import Img from './Img.astro';
+import { catLabel, fmtDate, T, type Article, type Lang } from '../lib/site';
+
+interface Props {
+  a: Article;
+  lang: Lang;
+}
+const { a, lang } = Astro.props;
+---
+<article class="card" data-cat={a.cat}>
+  <a href={`/${a.path}`} class="card-link">
+    {a.img ? (
+      <div class="card-img"><Img src={a.img} sizes="(max-width: 860px) 100vw, 420px" /></div>
+    ) : (
+      <div class={`card-img placeholder cat-${a.cat}`}><span>{catLabel(a.cat, lang)}</span></div>
+    )}
+    <div class="card-body">
+      <div class="meta"><span class={`chip cat-${a.cat}`}>{catLabel(a.cat, lang)}</span><time datetime={a.date.slice(0, 10)}>{fmtDate(a.date, lang)}</time></div>
+      <h3>{a.title}</h3>
+      <p>{a.excerpt}</p>
+      <span class="read">{a.minutes} {T[lang].minRead}</span>
+    </div>
+  </a>
+</article>

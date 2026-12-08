@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Card from '../../../components/Card.astro';
+import FilterBar from '../../../components/FilterBar.astro';
+import { articlesIn, LANGS, other, T, type Lang } from '../../../lib/site';
+
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const items = await articlesIn(lang);
+---
+<Base lang={lang} title={t.allArticles} active="articles" altPath={`${other(lang)}/articles/`} description={t.latestLead} path={`${lang}/articles/`}>
+<section class="page-head"><div class="wrap"><p class="eyebrow">{t.site}</p><h1>{t.allArticles}</h1><p class="lead">{t.latestLead}</p></div></section>
+<section class="wrap block"><FilterBar lang={lang} items={items} /><div class="grid grid-3" id="list">{items.map((a) => <Card a={a} lang={lang} />)}</div></section>
+</Base>

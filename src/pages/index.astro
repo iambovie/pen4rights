@@ -1,0 +1,22 @@
+---
+// Language picker at "/". Old single-page-app links (/#/article/…, ?pfr_edition=dv) are handled by
+// /assets/legacy.js (written by prepare.py), because URL fragments never reach the server.
+import { abs } from '../lib/site';
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pen for Rights</title>
+<link rel="canonical" href={abs('en/')}>
+<link rel="alternate" hreflang="en" href={abs('en/')}><link rel="alternate" hreflang="dv" href={abs('dv/')}>
+<link rel="alternate" hreflang="x-default" href={abs('en/')}>
+<script is:inline src="/assets/legacy.js"></script>
+<script is:inline>if(!location.hash.startsWith('#/')){var q=new URLSearchParams(location.search).get('pfr_edition'),
+s=q||localStorage.getItem('pfr-language')||((navigator.language||'').startsWith('dv')?'dv':'en');
+location.replace(s==='dv'?'/dv/':'/en/')}</script>
+<noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
+</head>
+<body><a href="/en/">English</a> · <a href="/dv/">ދިވެހި</a></body>
+</html>

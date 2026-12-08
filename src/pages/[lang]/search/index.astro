@@ -1,0 +1,18 @@
+---
+// Search uses Pagefind (site/pagefind, built after Astro); index.js is the fallback when it's missing.
+import Base from '../../../layouts/Base.astro';
+import { CATEGORIES, catLabel, ICONS, LANGS, other, T, type Lang } from '../../../lib/site';
+
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+---
+<Base lang={lang} title={t.search} altPath={`${other(lang)}/search/`}>
+<section class="page-head"><div class="wrap narrow"><h1>{t.search}</h1>
+<form class="search-box" role="search" onsubmit="return false"><span set:html={ICONS.search} /><input id="q" type="search" placeholder={t.searchPlaceholder} autocomplete="off" autofocus></form>
+<div class="filters" id="search-filters" role="toolbar"><button class="filter on" data-scat="">{t.all}</button>{CATEGORIES.map((c) => <button class="filter" data-scat={c.id} data-label={catLabel(c.id, lang)}>{catLabel(c.id, lang)}</button>)}</div>
+<p class="muted" id="count" data-results={t.results} data-none={t.noResults}></p></div></section>
+<section class="wrap narrow block"><div id="results" class="results" data-pre="/"></div></section>
+<script is:inline src="index.js"></script>
+</Base>

@@ -1,0 +1,117 @@
+---
+// Page shell: <head> (SEO, social cards, hreflang, JSON-LD), header, footer.
+import { abs, catLabel, CATEGORIES, ICONS, LOCALES, NAV, other, SECTIONS, T, VERSION, YEAR, type Article, type Lang } from '../lib/site';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description?: string;
+  active?: string; // nav item to highlight
+  altPath?: string | null; // the same page in the other language ("dv/about/")
+  altOk?: boolean; // false: altPath is only the other language's home page, not a translation
+  bodyClass?: string;
+  path?: string | null; // this page ("en/about/"); null = not indexed (search, 404)
+  image?: string | null; // social card image ("img/…-og.jpg")
+  article?: Article;
+}
+const { lang, title, description, active = '', altPath, altOk = true, bodyClass = '', path = null, image, article } = Astro.props;
+const t = T[lang];
+const o = other(lang);
+const alt = '/' + (altPath || `${o}/`);
+const fullTitle = title !== t.site ? `${title} · ${t.site}` : t.site;
+const desc = description || t.heroLead;
+const url = path !== null ? abs(path) : null;
+const alts = altOk && altPath && path !== null ? { [lang]: path, [o]: altPath } : null;
+const img = abs(image || 'assets/p4r-logo.png');
+const section = article ? catLabel(article.cat, lang) : '';
+const ld = article && {
+  '@context': 'https://schema.org', '@type': 'Article', headline: article.title.slice(0, 110),
+  description: desc, inLanguage: lang, mainEntityOfPage: url, image: [img],
+  datePublished: article.date + '+05:00', dateModified: article.modified + '+05:00', articleSection: section,
+  author: { '@type': 'Organization', name: article.author },
+  publisher: { '@type': 'Organization', name: T.en.site, logo: { '@type': 'ImageObject', url: abs('assets/p4r-logo.png') } },
+};
+---
+<!doctype html>
+<html lang={lang} dir={lang === 'dv' ? 'rtl' : 'ltr'}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{fullTitle}</title>
+<meta name="description" content={desc}>
+{url === null ? <meta name="robots" content="noindex"> : (
+  <>
+    <link rel="canonical" href={url}>
+    {alts && Object.entries(alts).sort().map(([l, p]) => <link rel="alternate" hreflang={l} href={abs(p)}>)}
+    {alts && <link rel="alternate" hreflang="x-default" href={abs(alts.en)}>}
+    <link rel="alternate" type="application/rss+xml" title={t.site} href={`/${lang}/feed.xml`}>
+    <meta property="og:site_name" content={t.site}>
+    <meta property="og:type" content={article ? 'article' : 'website'}>
+    <meta property="og:title" content={title}>
+    <meta property="og:description" content={desc}>
+    <meta property="og:url" content={url}>
+    <meta property="og:locale" content={LOCALES[lang]}>
+    <meta property="og:locale:alternate" content={LOCALES[o]}>
+    <meta property="og:image" content={img}>
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'}>
+    <meta name="twitter:title" content={title}>
+    <meta name="twitter:description" content={desc}>
+    <meta name="twitter:image" content={img}>
+    {article && (
+      <>
+        <meta property="article:published_time" content={article.date + '+05:00'}>
+        <meta property="article:modified_time" content={article.modified + '+05:00'}>
+        <meta property="article:section" content={section}>
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(ld).replaceAll('</', '<\\/')} />
+      </>
+    )}
+  </>
+)}
+<meta name="theme-color" content="#0f2a52">
+<link rel="icon" href="/assets/p4r-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href={`/assets/style.css?v=${VERSION}`}>
+<script is:inline>document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+</head>
+<body class={bodyClass}>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href={`/${lang}/`}>
+      <img src="/assets/p4r-logo.png" alt="" width="40" height="40">
+      <span><strong>{t.site}</strong><small>{t.tag}</small></span>
+    </a>
+    <nav class="nav" id="nav">{NAV.map((k) => <a href={`/${lang}/${k}/`} aria-current={active === k ? 'page' : undefined}>{t[k]}</a>)}</nav>
+    <div class="tools">
+      <a class="icon-btn" href={`/${lang}/search/`} aria-label={t.search} set:html={ICONS.search} />
+      <button class="icon-btn" id="theme" aria-label={t.theme} set:html={ICONS.moon} />
+      <a class="lang-btn" href={alt} hreflang={o} lang={o} title={t.switchLabel}>{t.switch}</a>
+      <button class="icon-btn menu-btn" id="menu" aria-label={t.menu} aria-expanded="false" aria-controls="nav" set:html={ICONS.menu} />
+    </div>
+  </div>
+</header>
+<main id="main">
+<slot />
+</main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href={`/${lang}/`}><img src="/assets/p4r-logo.png" alt="" width="40" height="40"><span><strong>{t.site}</strong><small>{t.tag}</small></span></a>
+      <p class="muted">{t.footer}</p>
+    </div>
+    <div class="footer-links">
+      <h4>{t.categories}</h4>
+      {CATEGORIES.map((c) => <a href={`/${lang}/category/${c.id}/`}>{catLabel(c.id, lang)}</a>)}
+    </div>
+    <div class="footer-links">
+      <h4>{t.site}</h4>
+      {SECTIONS.map((s) => <a href={`/${lang}/${s}/`}>{t[s]}</a>)}
+    </div>
+  </div>
+  <div class="wrap footer-bottom muted"><span>© {YEAR} {t.site}</span><a href="#main">{t.backTop} ↑</a></div>
+</footer>
+<script is:inline src={`/assets/app.js?v=${VERSION}`} defer></script>
+</body>
+</html>

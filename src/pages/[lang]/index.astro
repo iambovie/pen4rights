@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import Img from '../../components/Img.astro';
+import SectionHead from '../../components/SectionHead.astro';
+import { articlesIn, CATEGORIES, catLabel, fmtDate, ICONS, LANGS, other, T, type Lang } from '../../lib/site';
+
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = T[lang];
+const items = await articlesIn(lang);
+const lead = items.find((a) => a.img) ?? items[0];
+const rest = items.filter((a) => a !== lead);
+const count = (id: string) => items.filter((a) => a.cat === id).length;
+---
+<Base lang={lang} title={t.site} altPath={`${other(lang)}/`} path={`${lang}/`} image={lead.og}>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{t.heroEyebrow}</p>
+      <h1>{t.heroTitle}</h1>
+      <p class="lead">{t.heroLead}</p>
+      <div class="actions">
+        <a class="btn primary" href={`/${lang}/research/`}>{t.readResearch}</a>
+        <a class="btn" href={`/${lang}/advocacy/`}>{t.readAdvocacy}</a>
+      </div>
+    </div>
+    <a class="hero-feature" href={`/${lead.path}`}>
+      {lead.img && <Img src={lead.img} sizes="(max-width: 1060px) 100vw, 600px" eager />}
+      <div class="hero-feature-body">
+        <span class={`chip cat-${lead.cat}`}>{catLabel(lead.cat, lang)}</span>
+        <h2>{lead.title}</h2>
+        <p>{lead.excerpt}</p>
+        <span class="read">{fmtDate(lead.date, lang)} · {lead.minutes} {t.minRead}</span>
+      </div>
+    </a>
+  </div>
+</section>
+<section class="wrap block">
+  <div class="split">
+    <div><SectionHead title={t.latest} lead={t.latestLead} link={{ href: `/${lang}/articles/`, label: t.allArticles }} />
+      <div class="grid">{rest.slice(4, 10).map((a) => <Card a={a} lang={lang} />)}</div>
+    </div>
+    <aside class="side"><h3 class="side-title">{t.featured || t.latest}</h3>
+      {rest.slice(0, 4).map((a) => (
+        <a class="side-item" href={`/${a.path}`}><span class={`chip cat-${a.cat}`}>{catLabel(a.cat, lang)}</span><strong>{a.title}</strong><time>{fmtDate(a.date, lang)}</time></a>
+      ))}
+    </aside>
+  </div>
+</section>
+<section class="tracks">
+  <div class="wrap">
+    <SectionHead title={t.platformTitle} lead={t.platformLead} />
+    <div class="track-grid">
+      <a class="track" href={`/${lang}/advocacy/`}><span class="eyebrow">{t.advocacy}</span><h3>{t.advocacyName}</h3><p>{t.advocacyText}</p><span class="more">{t.readAdvocacy} <Fragment set:html={ICONS.arrow} /></span></a>
+      <a class="track" href={`/${lang}/research/`}><span class="eyebrow">{t.research}</span><h3>{t.researchName}</h3><p>{t.researchText}</p><span class="more">{t.readResearch} <Fragment set:html={ICONS.arrow} /></span></a>
+    </div>
+  </div>
+</section>
+<section class="wrap block">
+  <SectionHead title={t.categories} lead={t.categoryLead} />
+  <div class="cat-grid">
+    {CATEGORIES.map((c) => (
+      <a class={`cat-tile cat-${c.id}`} href={`/${lang}/category/${c.id}/`}><span class="cat-name">{catLabel(c.id, lang)}</span><span class="cat-long">{lang === 'en' ? c.long : ''}</span><span class="cat-count">{count(c.id)} {t.articlesCount}</span></a>
+    ))}
+  </div>
+</section>
+</Base>
