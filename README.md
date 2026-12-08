@@ -100,9 +100,9 @@ buttons or the contents list) and the section pages.
 
 ### English ↔ Dhivehi translations
 `data/translations.json` lists which articles are translations of each other. It drives the
-"Read in Dhivehi / English" button, the language switch, and `hreflang` tags. It holds 42 pairs:
-4 linked on the original site, 35 confirmed by comparing titles, and 3 marked `"likely"` that
-need checking. The other 22 Dhivehi articles appear to be Dhivehi-only.
+"Read in Dhivehi / English" button, the language switch, and `hreflang` tags. It holds 39 pairs:
+4 linked on the original site and 35 confirmed by comparing titles. Three earlier "likely" pairs
+were checked against the full text and turned out to be related articles, not translations, so they are marked `"rejected"`. The other 25 Dhivehi articles are Dhivehi-only.
 
 New articles are paired automatically by `prepare.py` (the logic is in `pairing.py`). The English
 and Dhivehi versions share almost no words, so it compares what survives translation: publication
