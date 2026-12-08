@@ -166,7 +166,8 @@ version (where one exists) and, for articles, `Article` JSON-LD. Also generated:
 | `src/content.config.ts` | Content collections (`articles`, `sections`) read from `src/data/` |
 | `public/assets/` | `style.css` (light/dark, RTL), `app.js` (filters, search, footnotes, share), logo, fonts |
 | `data/` | Source data: WordPress JSON, translation pairs, summaries, `media/` (uploads, not in Git) |
-| `.github/workflows/deploy.yml` | Daily sync → build → deploy to Cloudflare Pages |
+| `.github/workflows/deploy.yml` | Daily sync → build → deploy to the hosting over SSH |
+| `scripts/deploy.py` | Uploads changed files of `site/` over SSH |
 | `site/` | Build output (not in Git); generated files in `src/data/` and `public/` aren't either |
 
 ## Pages (per language: `en/`, `dv/`)
@@ -199,45 +200,45 @@ given as `DEPLOY_HOST`, `DEPLOY_PORT`, `DEPLOY_USER`, `DEPLOY_PATH`, `DEPLOY_KEY
 - HTTPS: a Let's Encrypt certificate issued with the account's `acme.sh` and installed via
   cPanel (`--deploy-hook cpanel_uapi`). The existing acme.sh cron job renews it automatically.
 
-### To Cloudflare Pages (GitHub workflow)
+### Automatic deploys (GitHub workflow)
 
-The site can also be served by **Cloudflare Pages** (free, global CDN, HTTPS). It reads `_redirects` and
-`_headers`, and the site fits its limits (≈1,100 files, none over 25 MB; 473 redirects).
 `.github/workflows/deploy.yml` runs on every push to `main`, daily at 06:00 Maldives time, and from
 the "Run workflow" button. Each run does the following:
 
 1. Restores `data/media/` and the image cache from the Actions cache.
 2. Runs `sync.py`. A scheduled run stops here if nothing changed in WordPress.
-3. Runs `npm run build` and `astro check` (type-checks the templates), then deploys `site/` to
-   Cloudflare Pages.
-4. Commits the refreshed `data/*.json`, so the repository keeps a history of every content change.
+3. Runs `npm run build` and `astro check` (type-checks the templates).
+4. Uploads the changed files to the hosting with `scripts/deploy.py`, the same script as above.
+5. Commits the refreshed `data/*.json`, so the repository keeps a history of every content change.
 
-If a step fails (WordPress down, build or type error), nothing is deployed, the live site stays
-as it was, and GitHub emails the repository owner.
+If a step fails (WordPress down, build or type error, SSH refused), nothing is deployed, the live
+site stays as it was, and GitHub emails the repository owner.
 
-### One-time setup
+**One-time setup.** In the GitHub repo, go to **Settings → Secrets and variables → Actions** and add
+these repository secrets:
 
-1. Create a GitHub repository (private is fine) and push this folder:
-   `git remote add origin https://github.com/<you>/<repo>.git && git push -u origin main`.
-2. In Cloudflare: **Workers & Pages → Create → Pages → Direct Upload**. Name the project
-   `maldivians4chagos`; there's no need to upload anything. Or run
-   `npx wrangler pages project create maldivians4chagos --production-branch=main`.
-3. Create an API token (**My Profile → API Tokens**) with the *Cloudflare Pages: Edit* permission.
-4. In the GitHub repo, go to **Settings → Secrets and variables → Actions** and add:
-   - secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`
-   - optionally, variables `CF_PAGES_PROJECT`, `SITE_URL` and `WP_URL`
-5. Run the workflow once (**Actions → Build and deploy → Run workflow**). The first run downloads
-   all uploads and converts every image, which takes about 10 minutes; later runs take 2–3 minutes.
-   Check the `*.pages.dev` address Cloudflare gives you.
-6. When you're ready to switch, add the custom domain to the Pages project (**Custom domains**). If
-   WordPress must keep running, move it to a subdomain first (see Editing content).
+| Secret | Value |
+|---|---|
+| `DEPLOY_SSH_KEY` | The whole private key file `~/.ssh/pen4rights_github_actions` (a key used only by GitHub, authorized on the server) |
+| `DEPLOY_HOST` | `63.250.38.158` |
+| `DEPLOY_USER` | the cPanel user |
+| `DEPLOY_PATH` | the domain's document root, e.g. `/home/<user>/pen4rights.bovie.live` |
 
-Without the Cloudflare secrets, the workflow still syncs and builds (useful as a check) but skips
-the deploy.
+Optional variables: `DEPLOY_PORT` (default `21098`), `SITE_URL` (default
+`https://pen4rights.bovie.live`) and `WP_URL`. Without the secrets, the workflow still syncs and
+builds (useful as a check) but skips the upload.
 
-**Netlify instead:** the same `site/` folder works as is (`_redirects` and `_headers` are Netlify
-formats too). Replace the Cloudflare step with
-`npx netlify-cli deploy --dir=site --prod` and the secrets `NETLIFY_AUTH_TOKEN` / `NETLIFY_SITE_ID`.
+- The server's SSH host key is pinned in the workflow, so the upload refuses to run if the server
+  answering isn't the expected one. If the host ever changes its key, update the line in the
+  "Set up SSH key" step (`ssh-keyscan -p 21098 -t ed25519 <host>`).
+- To revoke GitHub's access, delete the `pen4rights-github-actions` key in cPanel (**SSH Access →
+  Manage SSH Keys**) or from `~/.ssh/authorized_keys`. Your own key is separate.
+- The first run downloads all uploads and converts every image (about 10 minutes); later runs
+  take 2–3 minutes.
+
+**Cloudflare Pages / Netlify instead:** `site/` already contains `_redirects` and `_headers` in their
+formats, so it can be deployed as is (`npx wrangler pages deploy site` or
+`npx netlify-cli deploy --dir=site --prod`).
 
 **Any other host:** upload `site/` and recreate the redirect rules. Links are root-absolute
 (`/en/…`), so the site must be served at the root of its domain.

@@ -1,12 +1,15 @@
-# Pulls new posts from WordPress every day, rebuilds the site and deploys it to Cloudflare Pages.
+# Pulls new posts from WordPress every day, rebuilds the site and uploads it to the cPanel hosting over SSH
+# (scripts/deploy.py: only changed files are sent).
 #
 # One-time setup (repository Settings -> Secrets and variables -> Actions):
-#   secrets   CLOUDFLARE_API_TOKEN   token with the "Cloudflare Pages: Edit" permission
-#             CLOUDFLARE_ACCOUNT_ID  shown in the Cloudflare dashboard sidebar
-#   variables CF_PAGES_PROJECT       Pages project name (default: maldivians4chagos)
-#             SITE_URL               public address of the site (default: https://maldivians4chagos.com)
-#             WP_URL                 where WordPress lives (default: https://maldivians4chagos.com)
-# Without the Cloudflare secrets the workflow still syncs, builds and checks the site, but skips deploying.
+#   secrets   DEPLOY_SSH_KEY   private key authorised on the server (~/.ssh/pen4rights_github_actions)
+#             DEPLOY_HOST      server address
+#             DEPLOY_USER      cPanel / SSH user
+#             DEPLOY_PATH      the domain's document root, e.g. /home/<user>/<domain>
+#   variables DEPLOY_PORT      SSH port (default: 21098, Namecheap)
+#             SITE_URL         public address of the site (default: https://pen4rights.bovie.live)
+#             WP_URL           where WordPress lives (default: https://maldivians4chagos.com)
+# Without the secrets the workflow still syncs, builds and checks the site, but skips the upload.
 
 name: Build and deploy
 
@@ -29,9 +32,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      SITE_URL: ${{ vars.SITE_URL || 'https://maldivians4chagos.com' }}
+      SITE_URL: ${{ vars.SITE_URL || 'https://pen4rights.bovie.live' }}
       WP_URL: ${{ vars.WP_URL || 'https://maldivians4chagos.com' }}
-      HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+      DEPLOY_PORT: ${{ vars.DEPLOY_PORT || '21098' }}
+      HAS_SSH: ${{ secrets.DEPLOY_SSH_KEY != '' && secrets.DEPLOY_HOST != '' && secrets.DEPLOY_USER != '' && secrets.DEPLOY_PATH != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -90,17 +94,35 @@ jobs:
             .cache/img
           key: media-${{ github.run_id }}
 
-      - name: Deploy to Cloudflare Pages
-        if: steps.go.outputs.publish == 'true' && env.HAS_CLOUDFLARE == 'true'
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy site --project-name=${{ vars.CF_PAGES_PROJECT || 'maldivians4chagos' }} --branch=main --commit-dirty=true
+      - name: Set up SSH key and pinned host key
+        if: steps.go.outputs.publish == 'true' && env.HAS_SSH == 'true'
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          # The server's host key, pinned so the upload can't be redirected to another machine.
+          # If the host changes its key, update this line (ssh-keyscan -p <port> -t ed25519 <host>).
+          echo "[$DEPLOY_HOST]:$DEPLOY_PORT ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJsl/cMj30CXPgMilP6QoQfRUGQ7QVxvDeD7ymBmQTKn" > ~/.ssh/known_hosts
+
+      - name: Upload to hosting over SSH
+        if: steps.go.outputs.publish == 'true' && env.HAS_SSH == 'true'
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEPLOY_KEY: ~/.ssh/deploy_key
+        run: python scripts/deploy.py
 
       - name: Note skipped deploy
-        if: steps.go.outputs.publish == 'true' && env.HAS_CLOUDFLARE != 'true'
-        run: echo "::notice::Built OK. Add the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets to deploy."
+        if: steps.go.outputs.publish == 'true' && env.HAS_SSH != 'true'
+        run: echo "::notice::Built OK. Add the DEPLOY_SSH_KEY, DEPLOY_HOST, DEPLOY_USER and DEPLOY_PATH secrets to upload."
+
+      - name: Remove SSH key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
 
       # Keeps a history of the content in Git (only after a successful build).
       - name: Commit refreshed content

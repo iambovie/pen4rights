@@ -66,7 +66,9 @@ def local_files():
 
 
 def ssh_cmd(c, remote):
-    cmd = ["ssh", "-p", c["port"], "-o", "BatchMode=yes", "-o", "StrictHostKeyChecking=accept-new",
+    # Locally a new host is remembered on first use; in CI (host key pinned by the workflow) it must match.
+    strict = "yes" if os.environ.get("CI") else "accept-new"
+    cmd = ["ssh", "-p", c["port"], "-o", "BatchMode=yes", "-o", f"StrictHostKeyChecking={strict}",
            "-o", "ServerAliveInterval=30"]
     if c["key"]:
         cmd += ["-i", c["key"], "-o", "IdentitiesOnly=yes"]
