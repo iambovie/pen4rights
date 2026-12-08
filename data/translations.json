@@ -1,5 +1,5 @@
 {
-  "_about": "English <-> Dhivehi article pairs used for the language switch and hreflang links. status: known = linked on the original site; checked = titles compared and confirmed; likely = probable match, please verify. Delete an entry to unlink it, or add {\"en\": slug, \"dv\": slug} to link more. Titles are for reference only.",
+  "_about": "English <-> Dhivehi article pairs used for the language switch and hreflang links. status: known = linked on the original site; checked = titles compared and confirmed; likely = probable match, please verify; auto = matched automatically by prepare.py (pairing.py) for a new article; rejected = never link these two. To unlink a pair, set its status to rejected (deleting an auto pair lets it be matched again). Add {\"en\": slug, \"dv\": slug, \"status\": \"checked\"} to link more. 'suggested' lists possible pairs for articles published after reviewed_until; it is rewritten on every build. Titles are for reference only.",
   "pairs": [
     {
       "en": "protected-then-claimed",
@@ -295,5 +295,7 @@
       "en_title": "Chagos and the UN’s ‘Block-and-Overturn’ Pattern, with Maldivian Rights Back in Frame",
       "dv_title": "ފޯޅަވަހި ލިބޭނީ ކޮންއިރަކުންތޯއެވެ؟ މީގެ ކުރިން އދ ގެ ތެރެއިން މިފަދަ މައްސަލަތައް އަނބުރާ އަނެއްކޮޅަށް ޖަހާފަވޭތޯއެވެ؟"
     }
-  ]
+  ],
+  "reviewed_until": "2026-12-03T23:43:51",
+  "suggested": []
 }

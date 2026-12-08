@@ -20,6 +20,8 @@ from collections import Counter
 from datetime import datetime
 from html.parser import HTMLParser
 
+import pairing
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, "public")          # static files copied as-is by Astro
@@ -585,15 +587,51 @@ for k in _SUMMARIES:
 for a in articles:  # translation pairs: the original site's links first…
     t = a["translation_url"]
     a["translation"] = by_url.get(norm_url(t)) if t else None
-# …then the reviewed pairs in data/translations.json (edit that file to add or remove links).
+# …then the pairs in data/translations.json (edit that file to add or remove links).
 _by_slug = {(a["lang"], a["slug"]): a for a in articles}
 _tr_file = os.path.join(DATA, "translations.json")
-for pair in (load("translations.json")["pairs"] if os.path.exists(_tr_file) else []):
+_tr = load("translations.json") if os.path.exists(_tr_file) else {"pairs": []}
+_rejected = {(p["en"], p["dv"]) for p in _tr["pairs"] if p.get("status") == "rejected"}
+for pair in _tr["pairs"]:
+    if pair.get("status") == "rejected":
+        continue
     e, d = _by_slug.get(("en", pair["en"])), _by_slug.get(("dv", pair["dv"]))
     if not (e and d):
         print(f"  translations.json: no article for {pair.get('en')} / {pair.get('dv')} - skipped")
         continue
     e["translation"], d["translation"] = d["path"], e["path"]
+# …then new articles: confident matches are linked and saved as "auto", weaker ones suggested.
+_unpaired = {lang: {a["slug"]: pairing.features(a["date"], a["body"])
+                    for a in articles if a["lang"] == lang and not a["translation"]}
+             for lang in ("en", "dv")}
+_auto, _suggested = pairing.find_pairs(_unpaired["en"], _unpaired["dv"], _rejected)
+for en_slug, dv_slug, s in _auto:
+    e, d = _by_slug["en", en_slug], _by_slug["dv", dv_slug]
+    e["translation"], d["translation"] = d["path"], e["path"]
+    _tr["pairs"].append({"en": en_slug, "dv": dv_slug, "status": "auto", "score": s,
+                         "en_title": e["title"], "dv_title": d["title"]})
+    print(f"  translations: linked automatically (score {s}): {en_slug} <-> {dv_slug}")
+# Older articles were all checked by hand: only suggest pairs involving something newer.
+_tr.setdefault("reviewed_until", max(a["date"] for a in articles).isoformat())
+_cutoff = datetime.fromisoformat(_tr["reviewed_until"])
+_suggested = [(e, d, s) for e, d, s in _suggested
+              if max(_by_slug["en", e]["date"], _by_slug["dv", d]["date"]) > _cutoff]
+_tr["suggested"] = [{"en": e, "dv": d, "score": s, "en_title": _by_slug["en", e]["title"],
+                     "dv_title": _by_slug["dv", d]["title"]} for e, d, s in _suggested]
+_new_tr = json.dumps(_tr, ensure_ascii=False, indent=2) + "\n"
+with open(_tr_file, encoding="utf-8") as f:
+    _tr_changed = f.read() != _new_tr
+if _tr_changed:
+    with open(_tr_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(_new_tr)
+if _suggested:
+    print(f"  translations: {len(_suggested)} possible pair(s) to check, under \"suggested\" in data/translations.json")
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("### Possible translation pairs to check\n\nMove a correct one into `pairs` in "
+                    "`data/translations.json` (status `checked`), or add it with status `rejected`.\n\n"
+                    + "".join(f"- {x['en_title']} ↔ {x['dv_title']} (score {x['score']})\n"
+                              for x in _tr["suggested"]))
 
 for a in articles:  # final article HTML: linked footnotes, contents list, responsive images
     body, a["notes_linked"] = link_footnotes(a["body"], a["lang"])

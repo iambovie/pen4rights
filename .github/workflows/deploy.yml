@@ -124,9 +124,10 @@ jobs:
         if: always()
         run: rm -f ~/.ssh/deploy_key
 
-      # Keeps a history of the content in Git (only after a successful build).
+      # Keeps a history of the content (and automatically matched translation pairs) in Git,
+      # only after a successful build.
       - name: Commit refreshed content
-        if: steps.sync.outputs.changed == 'true' && steps.go.outputs.publish == 'true'
+        if: steps.go.outputs.publish == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"

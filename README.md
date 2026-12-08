@@ -102,8 +102,18 @@ buttons or the contents list) and the section pages.
 `data/translations.json` lists which articles are translations of each other. It drives the
 "Read in Dhivehi / English" button, the language switch, and `hreflang` tags. It holds 42 pairs:
 4 linked on the original site, 35 confirmed by comparing titles, and 3 marked `"likely"` that
-need checking. Delete an entry to unlink it, or add `{"en": "<slug>", "dv": "<slug>"}` to link more.
-The other 22 Dhivehi articles appear to be Dhivehi-only.
+need checking. The other 22 Dhivehi articles appear to be Dhivehi-only.
+
+New articles are paired automatically by `prepare.py` (the logic is in `pairing.py`). The English
+and Dhivehi versions share almost no words, so it compares what survives translation: publication
+date (within 30 days), the numbers in the text, the article's shape (headings, notes, paragraphs,
+images) and the links it cites.
+- **Clear match** → linked and saved with `"status": "auto"` (and its score). On the existing
+  pairs, this found 23 of 39 with no wrong links.
+- **Possible match** → listed under `"suggested"`, and in the GitHub workflow run's summary. Only
+  articles published after `reviewed_until` are suggested; older ones were all checked by hand.
+- To link a pair yourself, add `{"en": "<slug>", "dv": "<slug>", "status": "checked"}` to `pairs`.
+- To unlink a wrong pair, set its status to `"rejected"`. Don't delete it, or it may be matched again.
 
 ### Excerpts & summaries
 The short summary shown on cards, in search results, in RSS, and in the meta/OG description is
@@ -158,6 +168,7 @@ version (where one exists) and, for articles, `Article` JSON-LD. Also generated:
 | --- | --- |
 | `sync.py` | Pulls posts, pages, metadata and new uploads from WordPress into `data/` |
 | `prepare.py` | Content preparation: cleans WordPress HTML, footnotes, contents, excerpts, images, redirects |
+| `pairing.py` | Matches new English ↔ Dhivehi translations |
 | `src/pages/` | Routes: `[lang]/` home, `articles/`, `category/[cat]/`, `[page]/` (articles and section pages), `search/`, feeds, sitemap, 404 |
 | `src/layouts/Base.astro` | Page shell: head/SEO, header, footer |
 | `src/components/` | `Card`, `Img`, `ArticleView`, `SectionView`, `FilterBar`, `SectionHead` |
