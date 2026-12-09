@@ -563,9 +563,47 @@ def make_excerpt(a, body):
     return _trim(text)
 
 
+# Links to a PDF copy of the article itself ("PDF version (for citation…)", "Download PDF", "Full … Report
+# (PDF)") on Google Drive or in the uploads are dropped. Source documents such as "Download the complete
+# letter (PDF)" and PDFs cited as references are kept.
+_PDF_VERSION_TEXT = re.compile(r"\bPDF\s+version\b|\bDownload\s+PDF\b|\b(?:Report|Edition)\b.*\bPDF\b", re.I | re.S)
+_PDF_VERSION_LINK = re.compile(r'<a href="(?:https://drive\.google\.com/[^"]*|/media/[^"]*\.pdf)"[^>]*>(.*?)</a>', re.S)
+_PDF_CAPTION = re.compile(r"<em>\s*(?:For citation and formal submission purposes|Prepared for legal, scholarly and "
+                          r"diplomatic reference|This structured edition is intended for)[^<]*</em>")
+
+
+_DROPPED_MEDIA = set()  # uploads only linked by a removed link aren't copied to the site
+
+
+def drop_pdf_version_links(body):
+    def drop(link):
+        if not _PDF_VERSION_TEXT.search(strip_tags(link.group(1))):
+            return link.group(0)
+        href = re.search(r'href="/media/([^"]+)"', link.group(0))
+        if href:
+            _DROPPED_MEDIA.add(unquote(href.group(1)))
+        return ""
+
+    def fix_paragraph(m):
+        p = m.group(0)
+        new = _PDF_VERSION_LINK.sub(drop, p)
+        if new == p:
+            return p
+        new = _PDF_CAPTION.sub("", new)
+        new = re.sub(r"<em>\s*(?:A\s*)?\.?\s*</em>", "", new)          # "<em>A <link>.</em>" leftovers
+        new = re.sub(r"[📌📄]\s*(?=<br\s*/?>|</p>)", "", new)            # icon that introduced the link
+        new = re.sub(r"(<(?:strong|em)>)(?:\s*<br\s*/?>)+", r"\1", new)  # line breaks left at the start…
+        new = re.sub(r"(?:<br\s*/?>\s*)+(</(?:strong|em)>)(?=\s*</p>)", r"\1", new)  # …or at its end
+        new = re.sub(r"<(strong|em)>\s*</\1>", "", new)
+        new = re.sub(r"(?:\s|<br\s*/?>)+(</p>)$", r"\1", new)
+        new = re.sub(r"^(<p[^>]*>)(?:\s|<br\s*/?>)+", r"\1", new)
+        return "" if not strip_tags(new) else new
+    return re.sub(r"<p\b[^>]*>.*?</p>", fix_paragraph, body, flags=re.S)
+
+
 # --------------------------------------------------------------------------- process articles
 for a in articles:
-    body = sanitize(a["raw"], make_link_fn())
+    body = drop_pdf_version_links(sanitize(a["raw"], make_link_fn()))
     a["body"] = body
     text = strip_tags(body)
     a["text"] = text
@@ -823,6 +861,15 @@ def copy_media():
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             shutil.copy2(src, dst)
             copied += 1
+    # Remove files that are no longer used (public/media and public/img are generated, not in Git).
+    keep = {os.path.normcase(os.path.abspath(dst)) for _, dst in pairs}
+    for top in ("media", "img"):
+        for root, _, files in os.walk(os.path.join(OUT, top)):
+            for f in files:
+                p = os.path.join(root, f)
+                if f != ".htaccess" and os.path.normcase(os.path.abspath(p)) not in keep:
+                    os.remove(p)
+                    print(f"  removed unused {os.path.relpath(p, OUT)}")
     return copied
 
 
@@ -833,6 +880,8 @@ def main():
     write_json("images.json", {k: v for k, v in sorted(IMAGES.items()) if v})
     build_legacy_js()
     n_redirects = build_redirects()
+    everything = unquote(json.dumps(sections, ensure_ascii=False) + "".join(a["html"] for a in articles))
+    USED_MEDIA.difference_update({rel for rel in _DROPPED_MEDIA if f"/media/{rel}" not in everything})
     copied = copy_media()
     print(f"Prepared {len(articles)} articles ({len(by_lang['en'])} en, {len(by_lang['dv'])} dv), "
           f"{len(sections)} section pages -> src/data/\n"
