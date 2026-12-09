@@ -191,7 +191,7 @@ version (where one exists) and, for articles, `Article` JSON-LD. Also generated:
 ## Pages (per language: `en/`, `dv/`)
 
 Home · All articles (with category filters) · 8 category pages · each article · About · Advocacy ·
-Research · Editorial Standards · Support us · Downloads · Search (client-side, full text).
+Research · Editorial Standards · Support us · Search (client-side, full text).
 
 ## Deploying
 

@@ -374,16 +374,6 @@ html[lang=dv] .pn span{font-family:var(--thaana);line-height:1.7}
 .related h2{font-family:var(--display);font-weight:600;font-size:clamp(1.7rem,3vw,2.2rem);letter-spacing:-.02em;margin:0 0 1.8rem}
 .page-body{padding:3.5rem 0}
 
-/* downloads */
-.downloads{display:grid;gap:.8rem;margin-top:2rem;font-family:var(--sans)}
-.download{display:flex;align-items:center;gap:1rem;padding:1.15rem 1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);text-decoration:none!important;color:var(--ink)!important;transition:border-color .2s,transform .3s var(--ease),box-shadow .3s,var(--rv)}
-.download:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow)}
-.dl-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--accent-soft);color:var(--accent);flex:none;transition:background .2s,color .2s}
-.download:hover .dl-icon{background:var(--accent);color:#fff}
-.dl-body{display:grid;gap:.15rem;flex:1;min-width:0}
-.dl-body strong{font-size:1rem;line-height:1.35}
-.dl-body small{color:var(--muted);font-size:.82rem}
-.dl-go{font-size:.85rem;font-weight:600;color:var(--accent);white-space:nowrap}
 
 /* search */
 .search-box{display:flex;align-items:center;gap:.7rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.3rem 1.3rem;margin:1.6rem 0 1rem;box-shadow:0 12px 40px rgba(0,0,0,.2)}
@@ -468,7 +458,6 @@ html[lang=dv] .footer-links h4{letter-spacing:0;font-size:.95rem;text-transform:
   .brand strong{font-size:1rem}
   .lang-btn{padding:.35rem .6rem}
   .prose{font-size:1.08rem}
-  .download{flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media print{.header,.footer,.share,.prevnext,.related,.progress,.toc,.fn-pop,.skip,.byline .btn{display:none!important}body{background:#fff;color:#000}

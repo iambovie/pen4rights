@@ -2,7 +2,7 @@
 
 Reads the WordPress data in ./data (refreshed by sync.py) and writes:
   src/data/articles.json   cleaned article HTML with linked footnotes, contents list, excerpt, metadata
-  src/data/sections.json   About / Advocacy / Research / Standards / Support us / Downloads pages
+  src/data/sections.json   About / Advocacy / Research / Standards / Support us pages
   src/data/images.json     responsive image variants (WebP 480/960/1600 + 1200px JPEG for social cards)
   public/media, public/img   originals in use and their optimised variants
   public/_redirects, public/_headers, public/assets/legacy.js   old-URL handling
@@ -692,21 +692,7 @@ for a in articles:  # final article HTML: linked footnotes, contents list, respo
 
 by_lang = {l: [a for a in articles if a["lang"] == l] for l in ("en", "dv")}
 
-ICONS = {"file": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>'}
-
 # --------------------------------------------------------------------------- KEPT
-def downloads_html(raw, pre, lang):
-    items = re.findall(r'pfr-download-title">(.*?)</h3>.*?pfr-download-date[^>]*>(.*?)</p>.*?<a href="([^"]+)"', raw, re.S)
-    lead = re.search(r'<p class="lead[^"]*">(.*?)</p>', raw, re.S)
-    link = make_link_fn()
-    out = f'<p class="lead">{lead.group(1)}</p>' if lead else ""
-    out += '<div class="downloads">' + "".join(
-        f'<a class="download" href="{esc(link(u))}" target="_blank" rel="noopener"><span class="dl-icon">{ICONS["file"]}</span>'
-        f'<span class="dl-body"><strong>{title}</strong><small>{date}</small></span><span class="dl-go">{esc(T[lang]["openFile"])} ↗</span></a>'
-        for title, date, u in items) + "</div>"
-    return out
-
-
 def orig_segment(a):
     """Last path segment of the article's original WordPress URL, as published (percent-encoded)."""
     return a["orig"].rstrip("/").rsplit("/", 1)[-1]
@@ -755,10 +741,14 @@ def build_redirects():
             add(f"{a['lang']}/{seg}", a["path"])   # slugs normalised by this build
     pages = {"about-pen-for-rights": "about", "maldivians-for-chagos": "advocacy",
              "indian-ocean-decolonisation-initiative": "research", "research-publication-standards": "standards",
-             "membership": "membership", "downloads": "downloads"}
+             "membership": "membership"}
     for old, new in pages.items():
         add(old, f"en/{new}/")
         add("dv-" + old, f"dv/{new}/")
+    for lang in ("en", "dv"):                        # the Downloads page was removed
+        add(f"{lang}/downloads", f"{lang}/")
+    add("downloads", "en/")
+    add("dv-downloads", "dv/")
     add("advertising", "en/")
     add("dv-advertising", "dv/")
     for old in ("contact", "subscribe", "host-a-talk", "volunteer-form", "citizens-corner", "sign-the-petition"):
@@ -835,7 +825,7 @@ def build_sections():
             if not p:
                 continue
             raw = p["content"]
-            content = downloads_html(raw, "/", lang) if s == "downloads" else responsive_body(sanitize(raw, make_link_fn()), "/")
+            content = responsive_body(sanitize(raw, make_link_fn()), "/")
             out.append({"id": f"{lang}/{s}", "lang": lang, "slug": s, "title": html.unescape(p["title"]),
                         "html": content, "description": strip_tags(content)[:200].rsplit(" ", 1)[0] + "…"})
     return out

@@ -36,7 +36,7 @@
 
   // fade cards and tiles in as they scroll into view
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const items = $$('.card, .cat-tile, .track, .section-head, .download')
+    const items = $$('.card, .cat-tile, .track, .section-head')
       .filter(el => el.getBoundingClientRect().top > innerHeight);
     if (items.length) {
       root.classList.add('reveal');
