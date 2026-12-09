@@ -70,14 +70,14 @@ const ld = article && {
 <meta name="theme-color" content="#0f2a52">
 <link rel="icon" href="/assets/p4r-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href={`/assets/style.css?v=${VERSION}`}>
 <script is:inline>document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
 </head>
 <body class={bodyClass}>
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
-<header class="header">
+<header class:list={['header', { clear: bodyClass.includes('is-home') }]}>
   <div class="wrap header-inner">
     <a class="brand" href={`/${lang}/`}>
       <img src="/assets/p4r-logo.png" alt="" width="40" height="40">
@@ -97,9 +97,10 @@ const ld = article && {
 </main>
 <footer class="footer">
   <div class="wrap footer-grid">
-    <div>
+    <div class="footer-about">
       <a class="brand" href={`/${lang}/`}><img src="/assets/p4r-logo.png" alt="" width="40" height="40"><span><strong>{t.site}</strong><small>{t.tag}</small></span></a>
-      <p class="muted">{t.footer}</p>
+      <p>{t.heroLead}</p>
+      <p class="footer-place">{t.footer}</p>
     </div>
     <div class="footer-links">
       <h4>{t.categories}</h4>

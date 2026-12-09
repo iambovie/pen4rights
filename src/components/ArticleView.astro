@@ -23,25 +23,31 @@ const cat = catLabel(a.cat, lang);
   <header class="article-head wrap narrow">
     <a class={`chip cat-${a.cat}`} href={`/${lang}/category/${a.cat}/`} data-pagefind-ignore>{cat}</a>
     <h1 data-pagefind-meta="title">{a.title}</h1>
-    <div class="byline" data-pagefind-ignore><span>{a.author}</span><time datetime={a.date}>{fmtDate(a.date, lang)}</time><span class="read"><Fragment set:html={ICONS.clock} /> {a.minutes} {t.minRead}</span>{a.translation && <a class="btn small" href={`/${a.translation}`} hreflang={other(lang)}>{t.translation}</a>}</div>
+    <div class="byline" data-pagefind-ignore>
+      <img class="avatar" src="/assets/p4r-logo.png" alt="" width="44" height="44">
+      <div class="byline-text"><span class="author">{a.author}</span><span class="byline-sub"><time datetime={a.date}>{fmtDate(a.date, lang)}</time><span class="dot" aria-hidden="true"></span><span class="read"><Fragment set:html={ICONS.clock} /> {a.minutes} {t.minRead}</span></span></div>
+      {a.translation && <a class="btn small translation" href={`/${a.translation}`} hreflang={other(lang)}>{t.translation}</a>}
+    </div>
   </header>
-  <div class="wrap narrow">{a.hero && a.img && <figure class="article-hero"><Img src={a.img} sizes="(max-width: 800px) 100vw, 760px" eager /></figure>}</div>
+  {a.hero && a.img && <div class="wrap wide"><figure class="article-hero"><Img src={a.img} sizes="(max-width: 1100px) 100vw, 1080px" eager /></figure></div>}
   <div class:list={['article-layout', { 'has-toc': a.toc }]}><Fragment set:html={a.toc} /><div class="prose" data-go-note={t.goToNote} set:html={a.html} /></div>
   <div class="wrap narrow share" data-pagefind-ignore="all">
     <span>{t.share}</span>
-    <button class="btn small" data-copy><Fragment set:html={ICONS.link} /> {t.copyLink}</button>
-    <a class="btn small" data-share="x" href="#" target="_blank" rel="noopener">X</a>
-    <a class="btn small" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
-    <a class="btn small" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
-    <a class="btn small ghost" href={a.orig} target="_blank" rel="noopener">{t.original} ↗</a>
+    <div class="share-btns">
+      <button class="share-btn" data-copy aria-label={t.copyLink} title={t.copyLink} set:html={ICONS.link} />
+      <a class="share-btn" data-share="x" href="#" target="_blank" rel="noopener" aria-label="X" title="X" set:html={ICONS.x} />
+      <a class="share-btn" data-share="facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" set:html={ICONS.facebook} />
+      <a class="share-btn" data-share="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" set:html={ICONS.whatsapp} />
+    </div>
+    <a class="btn small ghost orig" href={a.orig} target="_blank" rel="noopener">{t.original} <Fragment set:html={ICONS.external} /></a>
   </div>
   <div class="wrap narrow" data-pagefind-ignore="all">
     {(newer || older) && (
       <nav class="prevnext">
-        {newer ? <a class="pn newer" href={`/${newer.path}`}><small>{t.newer}</small><span>{newer.title}</span></a> : <span />}
-        {older ? <a class="pn older" href={`/${older.path}`}><small>{t.older}</small><span>{older.title}</span></a> : <span />}
+        {newer ? <a class="pn newer" href={`/${newer.path}`}><small><span class="pn-arrow" set:html={ICONS.arrow} />{t.newer}</small><span>{newer.title}</span></a> : <span />}
+        {older ? <a class="pn older" href={`/${older.path}`}><small>{t.older}<span class="pn-arrow" set:html={ICONS.arrow} /></small><span>{older.title}</span></a> : <span />}
       </nav>
     )}
   </div>
 </article>
-<section class="wrap block related"><h2>{t.related}</h2><div class="grid grid-3">{related.map((r) => <Card a={r} lang={lang} />)}</div></section>
+<section class="related"><div class="wrap block"><h2>{t.related}</h2><div class="grid grid-3">{related.map((r) => <Card a={r} lang={lang} />)}</div></div></section>

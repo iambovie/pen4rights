@@ -18,11 +18,41 @@
   });
 
   // mobile menu
-  const menu = $('#menu'), nav = $('#nav');
+  const menu = $('#menu'), nav = $('#nav'), header = $('.header');
   menu?.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
     menu.setAttribute('aria-expanded', open);
+    clear();
   });
+
+  // home page: the header is see-through over the cover image until the page is scrolled
+  function clear() {
+    if (header && document.body.classList.contains('is-home')) {
+      header.classList.toggle('clear', scrollY < 40 && !nav?.classList.contains('open'));
+    }
+  }
+  addEventListener('scroll', clear, { passive: true });
+  clear();
+
+  // fade cards and tiles in as they scroll into view
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const items = $$('.card, .cat-tile, .track, .section-head, .download')
+      .filter(el => el.getBoundingClientRect().top > innerHeight);
+    if (items.length) {
+      root.classList.add('reveal');
+      const io = new IntersectionObserver(entries => {
+        let n = 0;
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          e.target.style.transitionDelay = `${Math.min(n++, 5) * 70}ms`;
+          e.target.classList.add('in');
+          e.target.addEventListener('transitionend', () => (e.target.style.transitionDelay = ''), { once: true });
+          io.unobserve(e.target);
+        }
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(el => { el.classList.add('rv'); io.observe(el); });
+    }
+  }
 
   // reading progress
   const bar = $('.progress');

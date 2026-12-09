@@ -1,25 +1,29 @@
 ---
+// Article card. variant: "feature" (large, title over the image) or "row" (compact, thumbnail beside the title).
 import Img from './Img.astro';
-import { catLabel, fmtDate, T, type Article, type Lang } from '../lib/site';
+import { catLabel, fmtDate, ICONS, T, type Article, type Lang } from '../lib/site';
 
 interface Props {
   a: Article;
   lang: Lang;
+  variant?: 'feature' | 'row';
 }
-const { a, lang } = Astro.props;
+const { a, lang, variant } = Astro.props;
+const cat = catLabel(a.cat, lang);
+const sizes = variant === 'feature' ? '(max-width: 860px) 100vw, 720px' : variant === 'row' ? '160px' : '(max-width: 860px) 100vw, 420px';
 ---
-<article class="card" data-cat={a.cat}>
+<article class:list={['card', variant && `card-${variant}`, `cat-${a.cat}`]} data-cat={a.cat}>
   <a href={`/${a.path}`} class="card-link">
     {a.img ? (
-      <div class="card-img"><Img src={a.img} sizes="(max-width: 860px) 100vw, 420px" /></div>
+      <div class="card-img"><Img src={a.img} sizes={sizes} /></div>
     ) : (
-      <div class={`card-img placeholder cat-${a.cat}`}><span>{catLabel(a.cat, lang)}</span></div>
+      <div class="card-img placeholder"><Fragment set:html={ICONS[a.cat]} /></div>
     )}
     <div class="card-body">
-      <div class="meta"><span class={`chip cat-${a.cat}`}>{catLabel(a.cat, lang)}</span><time datetime={a.date.slice(0, 10)}>{fmtDate(a.date, lang)}</time></div>
+      <span class="chip">{cat}</span>
       <h3>{a.title}</h3>
-      <p>{a.excerpt}</p>
-      <span class="read">{a.minutes} {T[lang].minRead}</span>
+      {variant !== 'row' && <p>{a.excerpt}</p>}
+      <div class="meta"><time datetime={a.date.slice(0, 10)}>{fmtDate(a.date, lang)}</time><span class="dot" aria-hidden="true"></span><span>{a.minutes} {T[lang].minRead}</span></div>
     </div>
   </a>
 </article>
