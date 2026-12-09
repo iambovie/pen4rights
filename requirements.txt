@@ -1,4 +1,3 @@
 # Optional but recommended: responsive WebP images and social-card JPEGs.
 # prepare.py and sync.py otherwise need only the Python standard library.
 Pillow>=10
-pypdf>=4      # only for `npm run pdfs` (combining article PDFs)

@@ -142,19 +142,6 @@ The rules live in `make_excerpt()` in `prepare.py`.
 - Articles of 6+ minutes with at least 3 section headings get a contents list: a sticky sidebar on
   wide screens (current section highlighted) and a collapsible box above the text on smaller ones.
 
-### Article PDFs
-`npm run pdfs` (after `npm run build`) prints every article to an A4 PDF with headless Edge or Chrome,
-using the site's print styles. Fonts, Dhivehi right-to-left text, images and footnotes come out as
-on the site. Each page's footer shows the article's web address and the page number, and links point
-to the public site. The PDFs go to `pdf/en/` and `pdf/dv/`, named `<date>-<slug>.pdf`. The script
-then combines them into `pdf/Pen-for-Rights-articles-en.pdf` and `…-dv.pdf`, oldest first, with a
-bookmark for each article.
-
-Existing PDFs are skipped, so after new posts only the new ones are printed. Use
-`node scripts/pdfs.mjs --force` to redo all (e.g. after a design change), or
-`--only=en/<slug>` for one. Needs `pypdf` (in `requirements.txt`) to combine them. Set
-`BROWSER=/path/to/chrome` if Edge/Chrome isn't found. `pdf/` isn't kept in Git.
-
 ### SEO & sharing
 Each page has a canonical URL, Open Graph / Twitter card tags, `hreflang` links to its other-language
 version (where one exists) and, for articles, `Article` JSON-LD. Also generated: `sitemap.xml`

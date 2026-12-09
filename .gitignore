@@ -29,8 +29,5 @@ data/media/
 .DS_Store
 Thumbs.db
 
-# Article PDFs (npm run pdfs)
-pdf/
-
 # SSH deploy settings (scripts/deploy.py)
 deploy.json

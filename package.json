@@ -8,7 +8,6 @@
     "build": "python prepare.py && astro build && pagefind --site site",
     "preview": "astro preview",
     "check": "astro check",
-    "pdfs": "node scripts/pdfs.mjs && python scripts/merge_pdfs.py",
     "deploy": "python scripts/deploy.py --build"
   },
   "dependencies": {
