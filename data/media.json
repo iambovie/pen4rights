@@ -1,5 +1,621 @@
 [
   {
+    "id": 6658,
+    "date": "2026-12-09T12:21:10",
+    "date_gmt": "2026-12-09T07:21:10",
+    "guid": {
+      "rendered": "https://maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg"
+    },
+    "modified": "2026-12-09T12:21:10",
+    "modified_gmt": "2026-12-09T07:21:10",
+    "slug": "french-and-maldivian-coastal-defence-ai-generated-illustration",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://maldivians4chagos.com/french-and-maldivian-coastal-defence-ai-generated-illustration/",
+    "title": {
+      "rendered": "French and Maldivian coastal defence — AI-generated illustration"
+    },
+    "author": 268290558,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "give_campaign_id": 0,
+      "_kadence_starter_templates_imported_post": false,
+      "jetpack_seo_llms_txt_always_include": false,
+      "_jetpack_social_image_focal_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "class_list": [
+      "post-6658",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "jetpack_likes_enabled": true,
+    "jetpack_shortlink": "https://wp.me/agEHRn-1Jo",
+    "jetpack_sharing_enabled": true,
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?ssl=1\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?fit=300%2C200&amp;ssl=1\" class=\"attachment-medium size-medium\" alt=\"AI-generated historical illustration showing French soldiers and Maldivian defenders discussing coastal defence while artillery is brought ashore.\" srcset=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?w=1200&amp;ssl=1 1200w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?resize=768%2C512&amp;ssl=1 768w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" data-attachment-id=\"6658\" data-permalink=\"https://maldivians4chagos.com/french-and-maldivian-coastal-defence-ai-generated-illustration/\" data-orig-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?fit=1200%2C800&amp;ssl=1\" data-orig-size=\"1200,800\" data-comments-opened=\"1\" data-image-title=\"French and Maldivian coastal defence — AI-generated illustration\" data-image-description=\"\" data-image-caption=\"&lt;p&gt;އޭއައި ބޭނުންކޮށްގެން ކުރަހާފަވާ ޚިޔާލީ ތަސްވީރެއް&lt;/p&gt;\n\" data-large-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?fit=1024%2C683&amp;ssl=1\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": "<p>އޭއައި ބޭނުންކޮށްގެން ކުރަހާފަވާ ޚިޔާލީ ތަސްވީރެއް</p>\n"
+    },
+    "alt_text": "AI-generated historical illustration showing French soldiers and Maldivian defenders discussing coastal defence while artillery is brought ashore.",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1200,
+      "height": 800,
+      "file": "2026/12/french-maldivian-coastal-defence-illustration-share.jpg",
+      "filesize": 296304,
+      "sizes": {
+        "medium": {
+          "file": "french-maldivian-coastal-defence-illustration-share-300x200.jpg",
+          "width": 300,
+          "height": 200,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?fit=300%2C200&ssl=1"
+        },
+        "large": {
+          "file": "french-maldivian-coastal-defence-illustration-share-1024x683.jpg",
+          "width": 1024,
+          "height": 683,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?fit=1024%2C683&ssl=1"
+        },
+        "thumbnail": {
+          "file": "french-maldivian-coastal-defence-illustration-share-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?resize=150%2C150&ssl=1"
+        },
+        "medium_large": {
+          "file": "french-maldivian-coastal-defence-illustration-share-768x512.jpg",
+          "width": 768,
+          "height": 512,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?fit=768%2C512&ssl=1"
+        },
+        "full": {
+          "file": "french-maldivian-coastal-defence-illustration-share.jpg?fit=1200%2C800&ssl=1",
+          "width": 1200,
+          "height": 800,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg?fit=1200%2C800&ssl=1"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": null,
+    "source_url": "https://maldivians4chagos.com/wp-content/uploads/2026/12/french-maldivian-coastal-defence-illustration-share.jpg",
+    "filename": "french-maldivian-coastal-defence-illustration-share.jpg",
+    "filesize": 296304,
+    "_links": {
+      "self": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media/6658",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/users/268290558"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/comments?post=6658"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6656,
+    "date": "2026-12-09T12:20:35",
+    "date_gmt": "2026-12-09T07:20:35",
+    "guid": {
+      "rendered": "https://maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg"
+    },
+    "modified": "2026-12-09T12:20:35",
+    "modified_gmt": "2026-12-09T07:20:35",
+    "slug": "french-naval-war-illustration-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://maldivians4chagos.com/french-naval-war-illustration-2/",
+    "title": {
+      "rendered": "French Naval War Illustration"
+    },
+    "author": 268290558,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "give_campaign_id": 0,
+      "_kadence_starter_templates_imported_post": false,
+      "jetpack_seo_llms_txt_always_include": false,
+      "_jetpack_social_image_focal_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "class_list": [
+      "post-6656",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "jetpack_likes_enabled": true,
+    "jetpack_shortlink": "https://wp.me/agEHRn-1Jm",
+    "jetpack_sharing_enabled": true,
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?ssl=1\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"169\" src=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?fit=300%2C169&amp;ssl=1\" class=\"attachment-medium size-medium\" alt=\"Illustrative painting of eighteenth-century French naval warfare\" srcset=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?w=1200&amp;ssl=1 1200w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?resize=768%2C432&amp;ssl=1 768w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" data-attachment-id=\"6656\" data-permalink=\"https://maldivians4chagos.com/french-naval-war-illustration-2/\" data-orig-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?fit=1200%2C675&amp;ssl=1\" data-orig-size=\"1200,675\" data-comments-opened=\"1\" data-image-title=\"French Naval War Illustration\" data-image-description=\"\" data-image-caption=\"&lt;p&gt;AI-generated historical illustration, not a contemporary record.&lt;/p&gt;\n\" data-large-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?fit=1024%2C576&amp;ssl=1\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": "<p>AI-generated historical illustration, not a contemporary record.</p>\n"
+    },
+    "alt_text": "Illustrative painting of eighteenth-century French naval warfare",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1200,
+      "height": 675,
+      "file": "2026/12/french-naval-war-illustration-share.jpg",
+      "filesize": 272724,
+      "sizes": {
+        "medium": {
+          "file": "french-naval-war-illustration-share-300x169.jpg",
+          "width": 300,
+          "height": 169,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?fit=300%2C169&ssl=1"
+        },
+        "large": {
+          "file": "french-naval-war-illustration-share-1024x576.jpg",
+          "width": 1024,
+          "height": 576,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?fit=1024%2C576&ssl=1"
+        },
+        "thumbnail": {
+          "file": "french-naval-war-illustration-share-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?resize=150%2C150&ssl=1"
+        },
+        "medium_large": {
+          "file": "french-naval-war-illustration-share-768x432.jpg",
+          "width": 768,
+          "height": 432,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?fit=768%2C432&ssl=1"
+        },
+        "full": {
+          "file": "french-naval-war-illustration-share.jpg?fit=1200%2C675&ssl=1",
+          "width": 1200,
+          "height": 675,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg?fit=1200%2C675&ssl=1"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": null,
+    "source_url": "https://maldivians4chagos.com/wp-content/uploads/2026/12/french-naval-war-illustration-share.jpg",
+    "filename": "french-naval-war-illustration-share.jpg",
+    "filesize": 272724,
+    "_links": {
+      "self": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media/6656",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/users/268290558"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/comments?post=6656"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6654,
+    "date": "2026-12-09T12:19:32",
+    "date_gmt": "2026-12-09T07:19:32",
+    "guid": {
+      "rendered": "https://maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg"
+    },
+    "modified": "2026-12-09T12:19:32",
+    "modified_gmt": "2026-12-09T07:19:32",
+    "slug": "greniers-chart-of-1776-detail-of-adu-candu-chagas-and-polveira-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://maldivians4chagos.com/greniers-chart-of-1776-detail-of-adu-candu-chagas-and-polveira-2/",
+    "title": {
+      "rendered": "Grenier&#8217;s chart of 1776, detail of Adu, Candu, Chagas and Polveira"
+    },
+    "author": 268290558,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "give_campaign_id": 0,
+      "_kadence_starter_templates_imported_post": false,
+      "jetpack_seo_llms_txt_always_include": false,
+      "_jetpack_social_image_focal_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "class_list": [
+      "post-6654",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "jetpack_likes_enabled": true,
+    "jetpack_shortlink": "https://wp.me/agEHRn-1Jk",
+    "jetpack_sharing_enabled": true,
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?ssl=1\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?fit=300%2C200&amp;ssl=1\" class=\"attachment-medium size-medium\" alt=\"Detail of a 1776 French engraved chart showing the Chagas islands, Diego Gorcia, dotted outlines labelled I. d&#039;Adu et Candu as the same as Chagas and Pedro Banhos, and Polveira incertaine at the edge.\" srcset=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?w=1200&amp;ssl=1 1200w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?resize=768%2C512&amp;ssl=1 768w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" data-attachment-id=\"6654\" data-permalink=\"https://maldivians4chagos.com/greniers-chart-of-1776-detail-of-adu-candu-chagas-and-polveira-2/\" data-orig-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?fit=1200%2C800&amp;ssl=1\" data-orig-size=\"1200,800\" data-comments-opened=\"1\" data-image-title=\"Grenier&amp;#8217;s chart of 1776, detail of Adu, Candu, Chagas and Polveira\" data-image-description=\"\" data-image-caption=\"&lt;p&gt;Grenier&amp;#8217;s chart of 1776 declares the Maldivian islands of Adu and Candu &amp;#8220;the same as the islands of Chagas and Pedro Banhos&amp;#8221;. Source gallica.bnf.fr / BnF, Cartes et plans, GE C-4646.&lt;/p&gt;\n\" data-large-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?fit=1024%2C683&amp;ssl=1\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": "<p>Grenier&#8217;s chart of 1776 declares the Maldivian islands of Adu and Candu &#8220;the same as the islands of Chagas and Pedro Banhos&#8221;. Source gallica.bnf.fr / BnF, Cartes et plans, GE C-4646.</p>\n"
+    },
+    "alt_text": "Detail of a 1776 French engraved chart showing the Chagas islands, Diego Gorcia, dotted outlines labelled I. d'Adu et Candu as the same as Chagas and Pedro Banhos, and Polveira incertaine at the edge.",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1200,
+      "height": 800,
+      "file": "2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg",
+      "filesize": 111649,
+      "sizes": {
+        "medium": {
+          "file": "grenier-1776-chart-adu-candu-chagas-share-300x200.jpg",
+          "width": 300,
+          "height": 200,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?fit=300%2C200&ssl=1"
+        },
+        "large": {
+          "file": "grenier-1776-chart-adu-candu-chagas-share-1024x683.jpg",
+          "width": 1024,
+          "height": 683,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?fit=1024%2C683&ssl=1"
+        },
+        "thumbnail": {
+          "file": "grenier-1776-chart-adu-candu-chagas-share-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?resize=150%2C150&ssl=1"
+        },
+        "medium_large": {
+          "file": "grenier-1776-chart-adu-candu-chagas-share-768x512.jpg",
+          "width": 768,
+          "height": 512,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?fit=768%2C512&ssl=1"
+        },
+        "full": {
+          "file": "grenier-1776-chart-adu-candu-chagas-share.jpg?fit=1200%2C800&ssl=1",
+          "width": 1200,
+          "height": 800,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg?fit=1200%2C800&ssl=1"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": null,
+    "source_url": "https://maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas-share.jpg",
+    "filename": "grenier-1776-chart-adu-candu-chagas-share.jpg",
+    "filesize": 111649,
+    "_links": {
+      "self": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media/6654",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/users/268290558"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/comments?post=6654"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6651,
+    "date": "2026-12-09T12:10:41",
+    "date_gmt": "2026-12-09T07:10:41",
+    "guid": {
+      "rendered": "https://maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg"
+    },
+    "modified": "2026-12-09T12:10:41",
+    "modified_gmt": "2026-12-09T07:10:41",
+    "slug": "greniers-chart-of-1776-detail-of-adu-candu-chagas-and-polveira",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://maldivians4chagos.com/greniers-chart-of-1776-detail-of-adu-candu-chagas-and-polveira/",
+    "title": {
+      "rendered": "Grenier&#8217;s chart of 1776, detail of Adu, Candu, Chagas and Polveira"
+    },
+    "author": 268290558,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "give_campaign_id": 0,
+      "_kadence_starter_templates_imported_post": false,
+      "jetpack_seo_llms_txt_always_include": false,
+      "_jetpack_social_image_focal_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "class_list": [
+      "post-6651",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "jetpack_likes_enabled": true,
+    "jetpack_shortlink": "https://wp.me/agEHRn-1Jh",
+    "jetpack_sharing_enabled": true,
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?ssl=1\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"200\" src=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=300%2C200&amp;ssl=1\" class=\"attachment-medium size-medium\" alt=\"Detail of a 1776 French engraved chart showing the Chagas islands, Diego Gorcia, dotted outlines labelled I. d&#039;Adu et Candu as the same as Chagas and Pedro Banhos, and Polveira incertaine at the edge.\" srcset=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?w=3190&amp;ssl=1 3190w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?resize=2048%2C1366&amp;ssl=1 2048w, https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?w=3000&amp;ssl=1 3000w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" data-attachment-id=\"6651\" data-permalink=\"https://maldivians4chagos.com/greniers-chart-of-1776-detail-of-adu-candu-chagas-and-polveira/\" data-orig-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=3190%2C2127&amp;ssl=1\" data-orig-size=\"3190,2127\" data-comments-opened=\"1\" data-image-title=\"Grenier&amp;#8217;s chart of 1776, detail of Adu, Candu, Chagas and Polveira\" data-image-description=\"\" data-image-caption=\"&lt;p&gt;Grenier&amp;#8217;s chart of 1776 declares the Maldivian islands of Adu and Candu &amp;#8220;the same as the islands of Chagas and Pedro Banhos&amp;#8221;. Source gallica.bnf.fr / BnF, Cartes et plans, GE C-4646.&lt;/p&gt;\n\" data-large-file=\"https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=1024%2C683&amp;ssl=1\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": "<p>Grenier&#8217;s chart of 1776 declares the Maldivian islands of Adu and Candu &#8220;the same as the islands of Chagas and Pedro Banhos&#8221;. Source gallica.bnf.fr / BnF, Cartes et plans, GE C-4646.</p>\n"
+    },
+    "alt_text": "Detail of a 1776 French engraved chart showing the Chagas islands, Diego Gorcia, dotted outlines labelled I. d'Adu et Candu as the same as Chagas and Pedro Banhos, and Polveira incertaine at the edge.",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 3190,
+      "height": 2127,
+      "file": "2026/12/grenier-1776-chart-adu-candu-chagas.jpg",
+      "filesize": 1054787,
+      "sizes": {
+        "medium": {
+          "file": "grenier-1776-chart-adu-candu-chagas-300x200.jpg",
+          "width": 300,
+          "height": 200,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=300%2C200&ssl=1"
+        },
+        "large": {
+          "file": "grenier-1776-chart-adu-candu-chagas-1024x683.jpg",
+          "width": 1024,
+          "height": 683,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=1024%2C683&ssl=1"
+        },
+        "thumbnail": {
+          "file": "grenier-1776-chart-adu-candu-chagas-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?resize=150%2C150&ssl=1"
+        },
+        "medium_large": {
+          "file": "grenier-1776-chart-adu-candu-chagas-768x512.jpg",
+          "width": 768,
+          "height": 512,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=768%2C512&ssl=1"
+        },
+        "1536x1536": {
+          "file": "grenier-1776-chart-adu-candu-chagas-1536x1024.jpg",
+          "width": 1536,
+          "height": 1024,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=1536%2C1024&ssl=1"
+        },
+        "2048x2048": {
+          "file": "grenier-1776-chart-adu-candu-chagas-2048x1366.jpg",
+          "width": 2048,
+          "height": 1366,
+          "virtual": true,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=2048%2C1366&ssl=1"
+        },
+        "full": {
+          "file": "grenier-1776-chart-adu-candu-chagas.jpg?fit=3190%2C2127&ssl=1",
+          "width": 3190,
+          "height": 2127,
+          "mime_type": "image/jpeg",
+          "source_url": "https://i0.wp.com/maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg?fit=3190%2C2127&ssl=1"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": null,
+    "source_url": "https://maldivians4chagos.com/wp-content/uploads/2026/12/grenier-1776-chart-adu-candu-chagas.jpg",
+    "filename": "grenier-1776-chart-adu-candu-chagas.jpg",
+    "filesize": 1054787,
+    "_links": {
+      "self": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media/6651",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/users/268290558"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://maldivians4chagos.com/wp-json/wp/v2/comments?post=6651"
+        }
+      ]
+    }
+  },
+  {
     "id": 6638,
     "date": "2026-12-03T23:42:59",
     "date_gmt": "2026-12-03T18:42:59",
