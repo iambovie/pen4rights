@@ -82,6 +82,10 @@ def write(path, content):
 USED_MEDIA = set()
 
 
+def is_pdf(path):
+    return path.lower().endswith(".pdf")
+
+
 def local_media(url):
     """Map an uploads URL to a site-relative media path if we have the file."""
     url = canon(url)
@@ -90,6 +94,8 @@ def local_media(url):
     rel = url[len(UPLOADS):].split("?")[0]
     from urllib.parse import unquote
     rel = unquote(rel)
+    if is_pdf(rel):  # PDFs are never published here; links keep pointing to the original WordPress file
+        return None
     if os.path.exists(os.path.join(DATA, "media", rel)):
         USED_MEDIA.add(rel)
         return "media/" + rel
@@ -579,7 +585,8 @@ def make_excerpt(a, body):
 # (PDF)") on Google Drive or in the uploads are dropped. Source documents such as "Download the complete
 # letter (PDF)" and PDFs cited as references are kept.
 _PDF_VERSION_TEXT = re.compile(r"\bPDF\s+version\b|\bDownload\s+PDF\b|\b(?:Report|Edition)\b.*\bPDF\b", re.I | re.S)
-_PDF_VERSION_LINK = re.compile(r'<a href="(?:https://drive\.google\.com/[^"]*|/media/[^"]*\.pdf)"[^>]*>(.*?)</a>', re.S)
+_PDF_VERSION_LINK = re.compile(r'<a href="(?:https://drive\.google\.com/[^"]*|(?:/media/|' + re.escape(UPLOADS) +
+                               r')[^"]*\.pdf)"[^>]*>(.*?)</a>', re.S | re.I)
 _PDF_CAPTION = re.compile(r"<em>\s*(?:For citation and formal submission purposes|Prepared for legal, scholarly and "
                           r"diplomatic reference|This structured edition is intended for)[^<]*</em>")
 
@@ -852,7 +859,8 @@ def export_articles():
 
 def copy_media():
     """Originals in use (full-resolution downloads, old /wp-content/uploads/ links) and optimised variants."""
-    pairs = [(os.path.join(DATA, "media", rel), os.path.join(OUT, "media", rel)) for rel in sorted(USED_MEDIA)]
+    pairs = [(os.path.join(DATA, "media", rel), os.path.join(OUT, "media", rel))
+             for rel in sorted(USED_MEDIA) if not is_pdf(rel)]  # PDFs are never published
     for info in IMAGES.values():
         if info:
             pairs += [(os.path.join(IMG_CACHE, rel), os.path.join(OUT, rel))
