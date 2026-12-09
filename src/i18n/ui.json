@@ -17,7 +17,11 @@
     "older",
     "newer",
     "articlesCount",
-    "contents"
+    "contents",
+    "archived",
+    "removedNote",
+    "notFound",
+    "notFoundLead"
   ],
   "categories": [
     {
@@ -148,7 +152,11 @@
       "backTop": "Back to top",
       "contents": "Contents",
       "backToText": "Back to text",
-      "goToNote": "Go to note"
+      "goToNote": "Go to note",
+      "archived": "Archived",
+      "removedNote": "This article was removed from the original website, maldivians4chagos.com, on {date}. This copy is kept here for the record.",
+      "notFound": "Page not found",
+      "notFoundLead": "This page doesn’t exist, or its address has changed. Try the search, or start from the latest articles."
     },
     "dv": {
       "site": "ޕެން ފޯ ރައިޓްސް",
@@ -205,7 +213,11 @@
       "backTop": "↑",
       "contents": "ފިހުރިސްތު",
       "backToText": "↩",
-      "goToNote": "→"
+      "goToNote": "→",
+      "archived": "އާކައިވް",
+      "removedNote": "މި ލިޔުން {date} ގައި maldivians4chagos.com ވެބްސައިޓުން ފޮހެލާފައިވެއެވެ. ރެކޯޑަށްޓަކައި މި ނަކަލު މިތާ ރައްކާކޮށްފައިވަނީއެވެ.",
+      "notFound": "ޞަފްޙާ ނުފެނުނު",
+      "notFoundLead": "މި ޞަފްޙާއެއް ނެތް، ނުވަތަ އެޑްރެސް ބަދަލުވެއްޖެ. ހޯދާ ބައި ބޭނުންކޮށްލާ، ނުވަތަ ފަހުގެ ލިޔުންތަކަށް ބަލާ."
     }
   }
 }

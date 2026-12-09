@@ -70,6 +70,13 @@ To publish straight away, use **Actions → Build and deploy → Run workflow**.
   `--dry-run` shows the changes without writing anything.
 - It saves nothing unless every request succeeds and WordPress returns at least 80% of the posts
   we already have, so a WordPress outage or error can't empty the site.
+- **Deleted posts stay on this site.** When a post disappears from WordPress (deleted, trashed or
+  unpublished), `sync.py` moves its last copy, with its category, image, author and translation
+  link, into `data/archived_posts.json`. The article keeps its address and gets a note: "This
+  article was removed from the original website … on <date>". Its cards are labelled "Archived",
+  and "View original" points to the Internet Archive's copy. If the post comes back on WordPress,
+  it is taken out of the archive automatically. To take an archived article off this site too,
+  delete its entry from `data/archived_posts.json`.
 - Section pages (About, Advocacy, Research, …) also come from WordPress.
 - Things kept in this repository, not WordPress: translation pairs for articles WordPress doesn't
   link (`data/translations.json`), hand-written summaries (`data/summaries.json`), interface text

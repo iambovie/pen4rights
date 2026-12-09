@@ -31,6 +31,7 @@ UPLOADS_RE = re.compile(r"https?://(?:www\.)?[^\s\"'<>()]+?/wp-content/uploads/[
 KNOWN_HOSTS = {"maldivians4chagos.com", "www.maldivians4chagos.com",
                urllib.parse.urlparse(WP_URL).netloc.lower()}
 MIN_RATIO = 0.8  # refuse to save if WordPress suddenly returns far fewer posts than we have
+ARCHIVE = "archived_posts.json"  # posts deleted (or unpublished) on WordPress, kept on the site with a note
 
 
 def fetch(url, raw=False, tries=4):
@@ -86,9 +87,9 @@ def media_dest(url):
     return dest if dest.startswith(os.path.normpath(MEDIA) + os.sep) else None
 
 
-def upload_urls(new):
+def upload_urls(new, archived=()):
     urls = {m["source_url"] for m in new["media"] if m.get("source_url")}
-    blob = json.dumps([new["posts"], new["pages"], new["embedded"]], ensure_ascii=False).replace("\\/", "/")
+    blob = json.dumps([new["posts"], new["pages"], new["embedded"], list(archived)], ensure_ascii=False).replace("\\/", "/")
     urls |= set(UPLOADS_RE.findall(blob))
     return sorted(u for u in urls if urllib.parse.urlparse(u).netloc.lower() in KNOWN_HOSTS)
 
@@ -139,9 +140,24 @@ def main():
         for p in group:
             print(f"  {label:8} {p['date'][:10]}  {title(p)}")
 
+    # --- posts removed from WordPress stay on the site as archived copies (data/archived_posts.json),
+    # with the theme data (category, image, author, translation link) they had when last seen.
+    archive = old(ARCHIVE) or []
+    restored = [a for a in archive if a["post"]["id"] in cur]
+    archive = [a for a in archive if a["post"]["id"] not in cur]
+    old_emb = old("embedded_PFR_WORDPRESS.json") or {"posts": {}}
+    emb_by_id = {e["id"]: e for lang in ("en", "dv") for e in old_emb.get("posts", {}).get(lang, [])}
+    today = time.strftime("%Y-%m-%d")
+    for p in removed:
+        archive.append({"removed": today, "post": p, "embedded": emb_by_id.get(p["id"])})
+    for a in restored:
+        print(f"  restored {a['post']['date'][:10]}  {title(a['post'])} (back on WordPress)")
+    if removed:
+        print(f"  {len(removed)} removed post(s) kept on the site as archived copies ({ARCHIVE})")
+
     # --- new uploads
     todo = []
-    for u in upload_urls(new):
+    for u in upload_urls(new, archive):
         d = media_dest(u)
         if d and not (os.path.exists(d) and os.path.getsize(d) > 0):
             todo.append((u, d))
@@ -152,7 +168,7 @@ def main():
             obj = [{k: v for k, v in it.items() if k != "jetpack-related-posts"} if isinstance(it, dict) else it
                    for it in obj]
         return re.sub(r'nonce=\\"[0-9a-f]+\\"', "", json.dumps(obj, ensure_ascii=False, sort_keys=True))
-    changed = bool(added or updated or removed or todo)
+    changed = bool(added or updated or removed or restored or todo)
     # pages.json is saved for reference but not compared: prepare.py doesn't read it, and a news-feed
     # widget on one page changes it constantly. (Section pages come from the embedded data.)
     for name, file in [(n, f"{n}.json") for n in COLLECTIONS if n != "pages"] + [("embedded", "embedded_PFR_WORDPRESS.json")]:
@@ -179,8 +195,11 @@ def main():
     for name in COLLECTIONS:
         save(f"{name}.json", new[name])
     save("embedded_PFR_WORDPRESS.json", new["embedded"])
+    if removed or restored:
+        save(ARCHIVE, archive)
 
-    print(f"Done: {len(added)} new, {len(updated)} updated, {len(removed)} removed posts; "
+    print(f"Done: {len(added)} new, {len(updated)} updated, {len(removed)} removed (archived), "
+          f"{len(restored)} restored posts; "
           f"{len(todo) - len(failed)} uploads downloaded" + (f", {len(failed)} failed" if failed else ""))
     for u, e in failed:
         print(f"  FAILED {u}: {e}")

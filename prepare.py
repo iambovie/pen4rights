@@ -220,6 +220,17 @@ posts_rest = load("posts.json")
 emb = load("embedded_PFR_WORDPRESS.json")
 wpcats = {c["id"]: c["slug"] for c in load("categories.json")}
 emb_by_id = {p["id"]: p for lang in ("en", "dv") for p in emb["posts"][lang]}
+# Posts deleted from WordPress stay on the site, with a note (sync.py keeps them in data/archived_posts.json).
+removed_on = {}
+_live_ids = {p["id"] for p in posts_rest}
+if os.path.exists(os.path.join(DATA, "archived_posts.json")):
+    for _a in load("archived_posts.json"):
+        if _a["post"]["id"] in _live_ids:
+            continue
+        posts_rest.append(_a["post"])
+        removed_on[_a["post"]["id"]] = _a["removed"]
+        if _a.get("embedded"):
+            emb_by_id.setdefault(_a["post"]["id"], _a["embedded"])
 
 articles = []
 for p in posts_rest:
@@ -243,6 +254,7 @@ for p in posts_rest:
         "orig": p["link"], "raw": p["content"]["rendered"],
         "excerpt_raw": p["excerpt"]["rendered"], "image_url": img,
         "author": e.get("author") or "Pen for Rights", "translation_url": e.get("translationUrl") or "",
+        "removed": removed_on.get(p["id"]),
     })
 articles.sort(key=lambda a: a["date"], reverse=True)
 
@@ -843,7 +855,7 @@ def write_json(name, obj):
 
 def export_articles():
     keys = ("lang", "slug", "path", "cat", "title", "modified", "orig", "author", "excerpt", "minutes",
-            "img", "og", "translation", "hero", "toc", "html")
+            "img", "og", "translation", "hero", "toc", "html", "removed")
     return [{"id": a["path"].rstrip("/"), "order": i, "date": a["date"].isoformat(),
              "searchText": a["text"][:20000], **{k: a[k] for k in keys}} for i, a in enumerate(articles)]
 

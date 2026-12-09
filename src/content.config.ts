@@ -27,6 +27,7 @@ const articles = defineCollection({
     toc: z.string(), // contents list HTML ("" when none)
     html: z.string(), // cleaned body: linked footnotes, heading ids, responsive images
     searchText: z.string(),
+    removed: z.string().nullable(), // "YYYY-MM-DD" when deleted from WordPress (kept here as an archived copy)
   }),
 });
 

@@ -28,6 +28,9 @@ const cat = catLabel(a.cat, lang);
       <div class="byline-text"><span class="author">{a.author}</span><span class="byline-sub"><time datetime={a.date}>{fmtDate(a.date, lang)}</time><span class="dot" aria-hidden="true"></span><span class="read"><Fragment set:html={ICONS.clock} /> {a.minutes} {t.minRead}</span></span></div>
       {a.translation && <a class="btn small translation" href={`/${a.translation}`} hreflang={other(lang)}>{t.translation}</a>}
     </div>
+    {a.removed && (
+      <p class="archived-note" role="note" data-pagefind-ignore><Fragment set:html={ICONS.archive} /><span>{t.removedNote.replace('{date}', fmtDate(a.removed, lang))}</span></p>
+    )}
   </header>
   {a.hero && a.img && <div class="wrap wide"><figure class="article-hero"><Img src={a.img} sizes="(max-width: 1100px) 100vw, 1080px" eager /></figure></div>}
   <div class:list={['article-layout', { 'has-toc': a.toc }]}><Fragment set:html={a.toc} /><div class="prose" data-go-note={t.goToNote} set:html={a.html} /></div>
@@ -39,7 +42,7 @@ const cat = catLabel(a.cat, lang);
       <a class="share-btn" data-share="facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" set:html={ICONS.facebook} />
       <a class="share-btn" data-share="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" set:html={ICONS.whatsapp} />
     </div>
-    <a class="btn small ghost orig" href={a.orig} target="_blank" rel="noopener">{t.original} <Fragment set:html={ICONS.external} /></a>
+    <a class="btn small ghost orig" href={a.removed ? `https://web.archive.org/web/${a.orig}` : a.orig} target="_blank" rel="noopener">{t.original} <Fragment set:html={ICONS.external} /></a>
   </div>
   <div class="wrap narrow" data-pagefind-ignore="all">
     {(newer || older) && (

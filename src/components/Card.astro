@@ -20,7 +20,7 @@ const sizes = variant === 'feature' ? '(max-width: 860px) 100vw, 720px' : varian
       <div class="card-img placeholder"><Fragment set:html={ICONS[a.cat]} /></div>
     )}
     <div class="card-body">
-      <span class="chip">{cat}</span>
+      <div class="chips"><span class="chip">{cat}</span>{a.removed && <span class="chip archived">{T[lang].archived}</span>}</div>
       <h3>{a.title}</h3>
       {variant !== 'row' && <p>{a.excerpt}</p>}
       <div class="meta"><time datetime={a.date.slice(0, 10)}>{fmtDate(a.date, lang)}</time><span class="dot" aria-hidden="true"></span><span>{a.minutes} {T[lang].minRead}</span></div>

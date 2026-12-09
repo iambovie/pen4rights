@@ -1,6 +1,29 @@
 ---
+// Served by the web server for any missing address (.htaccess: ErrorDocument 404 /404.html), so links are root-absolute.
 import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { articlesIn, ICONS, T } from '../lib/site';
+
+const en = T.en, dv = T.dv;
+const latest = (await articlesIn('en')).slice(0, 3);
 ---
-<Base lang="en" title="Not found">
-<section class="page-head"><div class="wrap narrow"><h1>Page not found</h1><p class="lead"><a href="/en/">Go to the home page</a> · <a href="/en/search/">Search the archive</a></p></div></section>
+<Base lang="en" title={en.notFound}>
+<section class="page-head not-found">
+  <div class="wrap narrow">
+    <p class="eyebrow">404</p>
+    <h1>{en.notFound}</h1>
+    <p class="lead">{en.notFoundLead}</p>
+    <form class="search-box" role="search" action="/en/search/" method="get"><span set:html={ICONS.search} /><input name="q" type="search" placeholder={en.searchPlaceholder} aria-label={en.search}></form>
+    <div class="actions">
+      <a class="btn primary" href="/en/">{en.home} <Fragment set:html={ICONS.arrow} /></a>
+      <a class="btn glass" href="/en/articles/">{en.allArticles}</a>
+      <a class="btn glass" href="/dv/" lang="dv">{dv.home}</a>
+    </div>
+    <div class="nf-dv" lang="dv" dir="rtl"><strong>{dv.notFound}</strong><span>{dv.notFoundLead}</span></div>
+  </div>
+</section>
+<section class="wrap block">
+  <div class="section-head"><div><h2>{en.latest}</h2></div><a class="more" href="/en/articles/">{en.allArticles} <Fragment set:html={ICONS.arrow} /></a></div>
+  <div class="grid grid-3">{latest.map((a) => <Card a={a} lang="en" />)}</div>
+</section>
 </Base>
